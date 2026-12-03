@@ -23,6 +23,7 @@ Han synes selv, det kan være svært at vælge næste bog og ramme den rigtige g
 
 ## Mønstre
 
+- **Originalitet tæller (3. dec. 2026):** Elsker Jim Collins og hans tilgang. *Great by Choice* fik "kun" 4/5, fordi mange af begreberne allerede var kendt fra *Good to Great*. Samme mønster som med *Deep Work*: kender han budskabet i forvejen, falder bogen.
 - **Elsker:** bøger med én stærk idé og en personlig stemme. Fortællinger med fremdrift, hvor en person kæmper sig igennem noget. Journalist på eventyr plus videnskab (*Born to Run*, *Breath*, *The Comfort Crisis*).
 - **Giver 3 stjerner:** taktiske playbooks og hype, fx *10X Rule*, *Hacking Growth*, *The Effective Executive*, *Only the Paranoid Survive*, *Getting to Yes*.
 - **Dropper:** tørre, systematiske bøger og bøger der ikke føles nye for ham: *Thinking in Systems*, *Competing Against Luck*, *Deep Work* (han kendte allerede budskabet om dybt arbejde).
