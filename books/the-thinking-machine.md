@@ -1,27 +1,28 @@
-# The Thinking Machine
+# The Thinking Machine (Stephen Witt)
 
-- **Forfatter:** Stephen Witt (2025)
-- **Undertitel:** Jensen Huang, Nvidia, and the World's Most Coveted Microchip
-- **Status:** læser (startet før 3. dec. 2026)
-- **Format:** ukendt
-- **Spor:** [AI, compute og Nvidia](../tracks/2026-12-ai-og-compute.md)
-- **Hvor langt:** ukendt
+- Undertitel: Jensen Huang, Nvidia, and the World's Most Coveted Microchip (2025)
+- Format: formentlig lydbog (ca. 10 timer). Bekræft.
+- Startet: ca. nov./dec. 2026
+- Hvor langt: ukendt
+- Afsluttet / droppet / pause:
+- Rating:
+- Johans dom i én sætning:
+- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md)
 
-## Hvorfor denne bog
-- (udfyldes)
+## Hvorfor han valgte den
+- Anbefalet 23. nov. 2026 i den tidligere læsechat: en founder-saga i stil med *Shoe Dog* (5/5), let at følge på løbeturen.
 
 ## Sessioner
-### 2026-12-03
+### 2026-12-03 (sted ukendt)
 - Svært at forstå forskellen på CPU og GPU. Første forklaring givet med analogien professorer mod stadion med lommeregnere. Se [cpu-vs-gpu](../concepts/cpu-vs-gpu.md).
 
-## Begreber
-- [CPU vs. GPU](../concepts/cpu-vs-gpu.md)
+## Idéer og personer vi har gravet i
 
-## Vigtigste idéer
-- (udfyldes undervejs)
+## Hans egne refleksioner og koblinger
+
+## Forbindelser til andre bøger
+- *Shoe Dog*, *Build*, *Zero to One*: founder-historier han har givet 4 til 5 stjerner.
 
 ## Citater
-- (udfyldes undervejs)
 
-## Vurdering
-- (når bogen er læst)
+## Usikkerheder

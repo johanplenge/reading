@@ -1,26 +1,21 @@
 # Johan som læser
 
-Ændrer sig sjældent. Udfyldes løbende, efterhånden som vi lærer hinanden at kende.
+Ændrer sig sjældent. Smag og ratings står i `taste.md`, podcasts i `podcasts.md`.
 
 ## Person
-- København. CEO, tre børn. Tiden er begrænset, så læsning og lytning skal passe ind i hverdagen.
-- Træner dagligt (se `johanplenge/coach`). Pendling og træning kan være lyttetid.
+- Dansk, CEO for Tattoodo (lille team i København), far til tre.
+- Løber og cykler gravel (træningen styres i `johanplenge/coach`).
 
-## Hvad han vil have ud af at læse
-- Forstå svære begreber ordentligt, ikke bare kunne genkende ordene.
+## Formater
+- **Lydbog (Audible)**, når han løber og er på farten. Det er her, det meste læses. Han kan ikke slå op undervejs, og navne hørt med øret kan være stavet forkert (fx "Cassie" for Trevor Kashey i The Comfort Crisis).
+- **Fysiske bøger** er til natbordet.
+- Tracker læsning på Goodreads. Bruger Spotify til podcasts og musik.
+
+## Hvad han vil have ud af det
 - Sparring på det, han læser, i stedet for at læse alene.
-- Overblik over hvad han har læst, og hjælp til at vælge det næste.
+- Forstå svære begreber ordentligt, ikke bare kunne genkende ordene.
+- Hjælp til at vælge næste bog. Han synes selv, det kan være svært at ramme den rigtige genre.
 
 ## Sådan lærer han bedst (antagelse, ret til)
 - Analogier og konkrete eksempler før teori.
-- Kort og præcist. Han siger fra, når en forklaring løber foran det, han har brug for.
-
-## Formater
-- Ukendt endnu: fysiske bøger, Kindle eller Audible?
-
-## Bøger, der har betydet noget (fra Coach)
-- Atomic Habits (James Clear)
-- Essentialism (Greg McKeown)
-- Endure (Alex Hutchinson)
-- 80/20 Running (Matt Fitzgerald)
-- Inspiration fra Peter Attia og Andrew Huberman (gerne mindre akademisk)
+- Kort og præcist. I travle perioder: lettere og med fortælling.

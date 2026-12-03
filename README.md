@@ -7,20 +7,18 @@ Start med `claude` i denne mappe. `CLAUDE.md` giver rollen og forklarer lagene.
 ## Lag
 | Mappe/fil | Hvad |
 |---|---|
-| `me/` | hvem han er som læser, og de spørgsmål han bærer rundt på |
-| `tracks/` | periodens spor (det aktive styrer anbefalinger) |
+| `me/` | læseren: person og formater, smag og ratings, podcasts, spørgsmål |
 | `books/` | én fil pr. bog vi diskuterer |
 | `concepts/` | begreber forklaret i hans eget sprog, på tværs af bøger |
 | `podcasts/` | noter pr. episode |
-| `shelf.md` | alt han har læst |
-| `queue.md` | næste bøger |
+| `queue.md` | læser nu, næste, pause |
+| `shelf.md` | alt han har læst (Goodreads + efter eksporten) |
+| `wishlist.md` | Goodreads "want to read" |
 | `log/` | læsedagbog, én fil pr. måned |
-| `data/` | eksporter (Goodreads osv.) |
+| `data/goodreads/` | rå Goodreads-eksport |
 
 ## Skills
-- `/bog`: diskutér hvor du er i bogen
+- `/bog`: diskutér hvor du er i bogen, start, afslut eller drop en bog
 - `/forklar`: forstå et svært begreb
 
-## Næste skridt
-- Goodreads-eksport ind i `data/goodreads/` og `shelf.md`
-- `/naeste`: anbefalinger ud fra hylde, spor og spørgsmål
+Historikken kom fra en tidligere claude.ai-chat 3. dec. 2026 og er ikke dobbelttjekket. Den rettes løbende.

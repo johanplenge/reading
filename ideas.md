@@ -5,13 +5,14 @@ Ting vi kan overveje senere. Nyeste øverst.
 Status: **ny** (ikke vurderet), **overvejes**, **i gang**, **lavet**, **droppet** (med grund).
 
 ### Anbefalinger: `/naeste`
-- **Dato:** 2026-12-03 · **Status:** overvejes (næste skridt)
-- **Idé:** Forslag til næste bog ud fra hylden, det aktive spor og `me/questions.md`. Audible-connectoren kan bruges til lydbøger.
+- **Dato:** 2026-12-03 · **Status:** overvejes
+- **Idé:** Forslag til næste bog ud fra hylden, de fire humør-spor og `me/questions.md`. Audible-connectoren kan bruges til lydbøger.
+- **Vurdering:** Reglerne står allerede i CLAUDE.md ("Når han vil have forslag"). Lav først en skill, hvis det bliver en fast rutine.
 - **Hvorfor:** Johans andet ønske efter sparring på bøgerne.
 
 ### Goodreads-historik
-- **Dato:** 2026-12-03 · **Status:** ny
-- **Idé:** Goodreads har intet åbent API. Johan eksporterer biblioteket som CSV (My Books → Import and export → Export Library), og vi læser det ind i `shelf.md`.
+- **Dato:** 2026-12-03 · **Status:** lavet (3. dec. 2026, eksport fra 27. okt. via den tidligere læsechat)
+- **Idé:** Goodreads har intet åbent API. Johan eksporterer biblioteket som CSV (My Books → Import and export → Export Library), og vi læser det ind i `shelf.md` og `wishlist.md`.
 - **Hvorfor:** Giver anbefalingerne historik fra dag ét.
 
 ### Billeder af bogreolen
@@ -21,7 +22,7 @@ Status: **ny** (ikke vurderet), **overvejes**, **i gang**, **lavet**, **droppet*
 ### Highlights fra Kindle
 - **Dato:** 2026-12-03 · **Status:** ny
 - **Idé:** Importér highlights og noter, hvis han læser på Kindle.
-- **Vurdering:** Afhænger af hans format. Spørg først.
+- **Vurdering:** Lav prioritet. Han læser mest som lydbog og på papir.
 
 ### Genkaldelse (spaced repetition)
 - **Dato:** 2026-12-03 · **Status:** ny

@@ -1,6 +1,6 @@
 # CPU vs. GPU
 
-- **Status:** forklaret, ikke genfortalt endnu
+- **Status:** forklaret (3. dec. 2026), ikke genfortalt endnu
 - **Dukker op i:** [The Thinking Machine](../books/the-thinking-machine.md)
 
 Status-trappen: *forklaret* (Claude har forklaret det) → *genfortalt* (Johan har forklaret det tilbage) → *sidder* (han kan bruge det i en ny sammenhæng).

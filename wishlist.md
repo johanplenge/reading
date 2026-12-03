@@ -1,0 +1,216 @@
+# Vil læse (Goodreads, 27. okt. 2026)
+
+212 titler, nyeste tilføjet først.
+
+- Inside the Box: How Constraints Make Us Better | David   Epstein | tilføjet 2026/08/24
+- The Charisma Myth: How Anyone Can Master the Art and Science of Personal Magnetism | Olivia Fox Cabane | tilføjet 2026/08/24
+- Kan man tænke sig rask? | Thomas Breinholt | tilføjet 2026/08/23
+- The Climb: My Story | Chris Froome | tilføjet 2026/07/07
+- The Rise of the Ultra Runners: A Journey to the Edge of Human Endurance | Adharanand Finn | tilføjet 2026/07/07
+- Stoner | John  Williams | tilføjet 2026/03/17
+- The Emperor of All Maladies: A Biography of Cancer | Siddhartha Mukherjee | tilføjet 2026/03/10
+- SPQR: A History of Ancient Rome | Mary Beard | tilføjet 2026/03/10
+- Guns, Germs, and Steel: The Fates of Human Societies | Jared Diamond | tilføjet 2026/03/10
+- Sam Walton: Made In America | Sam Walton | tilføjet 2026/03/10
+- Predictably Irrational: The Hidden Forces That Shape Our Decisions | Dan Ariely | tilføjet 2026/02/16
+- Conscious Business: How to Build Value Through Values | Fred Kofman | tilføjet 2026/02/16
+- Why Nations Fail: The Origins of Power, Prosperity, and Poverty | Daron Acemoğlu | tilføjet 2026/02/04
+- Reset: How to Change What's Not Working | Dan Heath | tilføjet 2026/02/01
+- The Precipice: Existential Risk and the Future of Humanity | Toby  Ord | tilføjet 2026/01/27
+- The Ape that Understood the Universe: How the Mind and Culture Evolve | Steve Stewart-Williams | tilføjet 2026/01/27
+- Scarcity: Why Having Too Little Means So Much | Sendhil Mullainathan | tilføjet 2025/12/17
+- When Everyone Knows That Everyone Knows...: Common Knowledge and the Mysteries of Money, Power, and Everyday Life | Steven Pinker | tilføjet 2025/12/01
+- Enlightenment Now: The Case for Reason, Science, Humanism, and Progress | Steven Pinker | tilføjet 2025/12/01
+- One Blade Of Grass: Finding the Old Road of the Heart, a Zen Memoir | Henry Shukman | tilføjet 2025/11/27
+- Quit: The Power of Knowing When to Walk Away | Annie Duke | tilføjet 2025/11/25
+- Positioning: The Battle for Your Mind | Al Ries | tilføjet 2025/11/25
+- Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability (Voices That Matter) | Steve Krug | tilføjet 2025/11/24
+- Mark Twain | Ron Chernow | tilføjet 2025/11/14
+- The Kite Runner | Khaled Hosseini | tilføjet 2025/11/09
+- Made to Stick: Why Some Ideas Survive and Others Die | Chip Heath | tilføjet 2025/11/09
+- Nudge: Improving Decisions About Health, Wealth, and Happiness | Richard H. Thaler | tilføjet 2025/11/04
+- Designing the Obvious: A Common Sense Approach to Web Application Design | Robert Hoekman Jr. | tilføjet 2025/11/04
+- The Power of Moments: Why Certain Experiences Have Extraordinary Impact | Chip Heath | tilføjet 2025/11/04
+- Why Has Nobody Told Me This Before? | Julie      Smith | tilføjet 2025/11/03
+- The Undoing Project: A Friendship That Changed Our Minds | Michael   Lewis | tilføjet 2025/11/03
+- The Master and Margarita | Mikhail Bulgakov | tilføjet 2025/10/28
+- Forbrydelse og straf | Fyodor Dostoevsky | tilføjet 2025/10/15
+- The Design of Everyday Things | Donald A. Norman | tilføjet 2025/10/14
+- Freakonomics: A Rogue Economist Explores the Hidden Side of Everything | Steven D. Levitt | tilføjet 2025/10/10
+- The Celestine Prophecy (Celestine Prophecy, #1) | James Redfield | tilføjet 2025/10/10
+- Billy Summers | Stephen  King | tilføjet 2025/10/08
+- Skin in the Game: The Hidden Asymmetries in Daily Life | Nassim Nicholas Taleb | tilføjet 2025/10/06
+- The Righteous Mind: Why Good People Are Divided by Politics and Religion | Jonathan Haidt | tilføjet 2025/10/06
+- The Hero with a Thousand Faces | Joseph Campbell | tilføjet 2025/10/06
+- 1984 | George Orwell | tilføjet 2025/10/06
+- The Gulag Archipelago | Aleksandr Solzhenitsyn | tilføjet 2025/10/06
+- A Secular Age | Charles Margrave Taylor | tilføjet 2025/10/06
+- On Earth We're Briefly Gorgeous | Ocean Vuong | tilføjet 2025/09/24
+- HjerneRo | Martin Kastrup | tilføjet 2025/09/17
+- How to Measure Anything: Finding the Value of "Intangibles" in Business | Douglas W. Hubbard | tilføjet 2025/09/16
+- The WEIRDest People in the World: How the West Became Psychologically Peculiar and Particularly Prosperous | Joseph Henrich | tilføjet 2025/09/12
+- How to Be Free: A Proven Guide to Escaping Life's Hidden Prisons | Shaka Senghor | tilføjet 2025/09/12
+- Writing My Wrongs | Shaka Senghor | tilføjet 2025/09/12
+- Your Guide to Not Getting Murdered in a Quaint English Village | Maureen Johnson | tilføjet 2025/09/08
+- The Three-Body Problem (Remembrance of Earth’s Past, #1) | Liu Cixin | tilføjet 2025/09/02
+- The Happiness Advantage: The Seven Principles of Positive Psychology That Fuel Success and Performance at Work | Shawn Achor | tilføjet 2025/08/18
+- The Happiness Hypothesis: Finding Modern Truth in Ancient Wisdom | Jonathan Haidt | tilføjet 2025/08/18
+- Stolen Focus: Why You Can't Pay Attention— and How to Think Deeply Again | Johann Hari | tilføjet 2025/08/18
+- Monetizing Innovation: How Smart Companies Design the Product Around the Price | Madhavan Ramanujam | tilføjet 2025/08/11
+- Endurance: Shackleton's Incredible Voyage | Alfred Lansing | tilføjet 2025/08/11
+- Give and Take: A Revolutionary Approach to Success | Adam  Grant | tilføjet 2025/07/02
+- The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever | Michael Bungay Stanier | tilføjet 2025/06/17
+- The Innovators: How a Group of Hackers, Geniuses and Geeks Created the Digital Revolution | Walter Isaacson | tilføjet 2025/05/29
+- Trillion Dollar Coach: The Leadership Playbook of Silicon Valley's Bill Campbell ― A Bestselling Guide to Management and Mentorship | Eric Schmidt | tilføjet 2025/05/28
+- The Cat Who Taught Zen: A Beautifully Illustrated Exploration of Self-Discovery | James Norbury | tilføjet 2025/05/28
+- The Confidence Gap | Russ Harris | tilføjet 2025/05/28
+- Team of Rivals: The Political Genius of Abraham Lincoln | Doris Kearns Goodwin | tilføjet 2025/05/19
+- The Next Conversation: Argue Less, Talk More | Jefferson Fisher | tilføjet 2025/05/14
+- Stillness Is the Key | Ryan Holiday | tilføjet 2025/05/12
+- Source Code: My Beginnings | Bill  Gates | tilføjet 2025/05/12
+- Titan: The Life of John D. Rockefeller, Sr. | Ron Chernow | tilføjet 2025/05/07
+- Clear Thinking: Turning Ordinary Moments into Extraordinary Results | Shane Parrish | tilføjet 2025/04/28
+- The Great Mental Models: General Thinking Concepts | Shane Parrish | tilføjet 2025/04/28
+- Mastery: The Keys to Success and Long-Term Fulfillment | George Leonard | tilføjet 2025/04/28
+- The Art of Learning: A Journey in the Pursuit of Excellence | Josh Waitzkin | tilføjet 2025/04/28
+- The Let Them Theory | Mel Robbins | tilføjet 2025/04/10
+- Nexus: A Brief History of Information Networks from the Stone Age to AI | Yuval Noah Harari | tilføjet 2025/04/08
+- Why Greatness Cannot Be Planned: The Myth of the Objective | Kenneth O. Stanley | tilføjet 2025/03/25
+- Optimal: How to Sustain Personal and Organizational Excellence Every Day | Daniel Goleman | tilføjet 2025/03/19
+- The Spell of the Sensuous: Perception and Language in a More-Than-Human World | David Abram | tilføjet 2025/03/19
+- Digital Minimalism: Choosing a Focused Life in a Noisy World | Cal Newport | tilføjet 2025/03/18
+- Think and Grow Rich | Napoleon Hill | tilføjet 2025/03/18
+- Selling Your Startup: Crafting the Perfect Exit, Selling Your Business, and Everything Else Entrepreneurs Need to Know | Alejandro Cremades | tilføjet 2025/03/18
+- Dare to Lead | Brené Brown | tilføjet 2025/03/14
+- The Making of a Manager: What to Do When Everyone Looks to You | Julie Zhuo | tilføjet 2025/03/14
+- Secrets of Sand Hill Road: Venture Capital and How to Get It | Scott Kupor | tilføjet 2025/03/04
+- Brave New World | Aldous Huxley | tilføjet 2025/03/04
+- How to Live: 27 conflicting answers and one weird conclusion | Derek Sivers | tilføjet 2025/02/25
+- Excellent Advice for Living: Wisdom I Wish I'd Known Earlier | Kevin Kelly | tilføjet 2025/02/25
+- Space and Place: The Perspective of Experience | Yi-Fu Tuan | tilføjet 2025/02/24
+- The Sports Gene: Inside the Science of Extraordinary Athletic Performance | David   Epstein | tilføjet 2025/02/24
+- Humankind: A Hopeful History | Rutger Bregman | tilføjet 2025/02/13
+- So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love | Cal Newport | tilføjet 2025/02/12
+- Talent is Overrated: What Really Separates World-Class Performers from Everybody Else | Geoff Colvin | tilføjet 2025/02/10
+- Finite and Infinite Games: A Vision of Life as Play and Possibility | James P. Carse | tilføjet 2025/02/07
+- Det Europæiske Forår | Kaspar Colling Nielsen | tilføjet 2025/01/30
+- What We Talk About When We Talk About Love | Raymond Carver | tilføjet 2025/01/24
+- How Bad Do You Want It? Mastering the Psychology of Mind over Muscle | Matt Fitzgerald | tilføjet 2025/01/15
+- The Brave Athlete: Calm the F*ck Down and Rise to the Occasion | Simon Marshall | tilføjet 2025/01/15
+- 80/20 Running: Run Stronger and Race Faster by Training Slower | Matt Fitzgerald | tilføjet 2025/01/14
+- Emotional Intelligence: Why It Can Matter More Than IQ | Daniel Goleman | tilføjet 2025/01/14
+- Winning: The Unforgiving Race to Greatness (Tim Grover Winning Series) | Tim S. Grover | tilføjet 2025/01/06
+- The Power of Regret: How Looking Backward Moves Us Forward | Daniel H. Pink | tilføjet 2024/12/23
+- Speed Reading: Learn to Read a 200+ Page Book in 1 Hour (Mental Performance) | Kam Knight | tilføjet 2024/12/19
+- Make It Stick: The Science of Successful Learning | Peter C. Brown | tilføjet 2024/12/17
+- The 21 Irrefutable Laws of Leadership: Follow Them and People Will Follow You | John C. Maxwell | tilføjet 2024/12/17
+- The Way of the Superior Man: A Spiritual Guide to Mastering the Challenges of Women, Work, and Sexual Desire | David Deida | tilføjet 2024/12/11
+- One Hundred Years of Solitude | Gabriel García Márquez | tilføjet 2024/12/06
+- Who: The A Method for Hiring | Geoff Smart | tilføjet 2024/12/05
+- The Five Dysfunctions of a Team | Patrick Lencioni | tilføjet 2024/12/05
+- Traction: A Startup Guide to Getting Customers | Gabriel Weinberg | tilføjet 2024/12/05
+- Magic Box Paradigm: A framework for startup acquisitions (First Edition - Second Edition Has Been Released) | Ezra  Roizen | tilføjet 2024/12/05
+- Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration | Ed Catmull | tilføjet 2024/12/03
+- Ultra-Processed People: The Science Behind Food That Isn't Food | Chris van Tulleken | tilføjet 2024/11/20
+- The Last Place on Earth: Scott and Amundsen's Race to the South Pole | Roland Huntford | tilføjet 2024/11/17
+- Misbehaving: The Making of Behavioral Economics | Richard H. Thaler | tilføjet 2024/10/01
+- Immune: a Journey into the Mysterious System that Keeps You Alive | Philipp Dettmer | tilføjet 2024/10/01
+- The Lessons of History | Will Durant | tilføjet 2024/09/26
+- Thinking Physics: Understandable Practical Reality | Lewis Carroll Epstein | tilføjet 2024/09/26
+- Thing Explainer: Complicated Stuff in Simple Words | Randall Munroe | tilføjet 2024/09/26
+- Presenting to Win: The Art of Telling Your Story | Jerry Weissman | tilføjet 2024/09/17
+- Hooked: How to Build Habit-Forming Products | Nir   Eyal | tilføjet 2024/09/16
+- The Art of Happiness | Dalai Lama XIV | tilføjet 2024/07/03
+- Wherever You Go, There You Are: Mindfulness Meditation in Everyday Life | Jon Kabat-Zinn | tilføjet 2024/07/01
+- You Can Negotiate Anything: The World's Best Negotiator Tells You How To Get What You Want | Herb Cohen | tilføjet 2024/06/28
+- A Guide to the Good Life: The Ancient Art of Stoic Joy | William B. Irvine | tilføjet 2024/06/28
+- Food Rules: An Eater's Manual | Michael Pollan | tilføjet 2024/06/28
+- Pattern Recognition (Blue Ant, #1) | William Gibson | tilføjet 2024/06/27
+- Just Kids | Patti Smith | tilføjet 2024/06/27
+- Zig Ziglar's Secrets of Closing the Sale: For Anyone Who Must Get Others to Say Yes! | Zig Ziglar | tilføjet 2024/06/27
+- The Art of Possibility: Transforming Professional and Personal Life | Rosamund Stone Zander | tilføjet 2024/06/27
+- How to Lie with Statistics | Darrell Huff | tilføjet 2024/06/12
+- Mastery | Robert Greene | tilføjet 2024/06/10
+- The Challenger Sale: Taking Control of the Customer Conversation | Matthew Dixon | tilføjet 2024/06/10
+- Do Hard Things: Why We Get Resilience Wrong and the Surprising Science of Real Toughness | Steve Magness | tilføjet 2024/06/09
+- Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger | Charles T. Munger | tilføjet 2024/05/24
+- The Rational Optimist: How Prosperity Evolves | Matt Ridley | tilføjet 2024/05/24
+- The Power of Habit: Why We Do What We Do in Life and Business | Charles Duhigg | tilføjet 2024/05/24
+- Lying | Sam Harris | tilføjet 2024/05/23
+- When They Win, You Win: Being a Great Manager Is Simpler Than You Think | Russ Laraway | tilføjet 2024/05/23
+- Radical Respect | Kim Malone Scott | tilføjet 2024/05/23
+- The Fund: Ray Dalio, Bridgewater Associates, and the Unraveling of a Wall Street Legend | Rob Copeland | tilføjet 2024/05/22
+- Connect: Building Exceptional Relationships with Family, Friends, and Colleagues | David L. Bradford | tilføjet 2024/05/22
+- The Autobiography of Benjamin Franklin | Benjamin Franklin | tilføjet 2024/04/02
+- The Compound Effect | Darren Hardy | tilføjet 2024/04/02
+- The Intelligent Investor | Benjamin Graham | tilføjet 2024/03/14
+- 7 Powers: The Foundations of Business Strategy | Hamilton Wright Helmer | tilføjet 2024/03/14
+- The Innovator's Dilemma: The Revolutionary Book that Will Change the Way You Do Business | Clayton M. Christensen | tilføjet 2024/03/10
+- No Rules Rules: Netflix and the Culture of Reinvention | Reed Hastings | tilføjet 2024/03/10
+- Built to Last: Successful Habits of Visionary Companies | Jim Collins | tilføjet 2024/03/06
+- Brain Energy: A Revolutionary Breakthrough in Understanding Mental Health—and Improving Treatment for Anxiety, Depression, OCD, PTSD, and More | Christopher M. Palmer | tilføjet 2024/02/22
+- The Art of Loving | Erich Fromm | tilføjet 2024/01/19
+- The Black Swan: The Impact of the Highly Improbable | Nassim Nicholas Taleb | tilføjet 2023/12/19
+- The Order of Time | Carlo Rovelli | tilføjet 2023/12/17
+- The Wager: A Tale of Shipwreck, Mutiny and Murder | David Grann | tilføjet 2023/12/10
+- The Body: A Guide for Occupants | Bill  Bryson | tilføjet 2023/12/03
+- Steve Jobs | Walter Isaacson | tilføjet 2023/11/22
+- Walt Disney: The Triumph of the American Imagination | Neal Gabler | tilføjet 2023/11/22
+- The Good Life: Lessons from the World's Longest Scientific Study of Happiness | Robert Waldinger | tilføjet 2023/11/21
+- The Score Takes Care of Itself: My Philosophy of Leadership | Bill   Walsh | tilføjet 2023/11/20
+- Outlive: The Science & Art of Longevity | Peter Attia | tilføjet 2023/11/16
+- When We Cease to Understand the World | Benjamín Labatut | tilføjet 2023/11/09
+- The Hitchhiker's Guide to the Galaxy (The Hitchhiker's Guide to the Galaxy, #1) | Douglas Adams | tilføjet 2023/11/07
+- Origins: How Earth's History Shaped Human History | Lewis Dartnell | tilføjet 2023/10/28
+- Brief Answers to the Big Questions | Stephen W. Hawking | tilføjet 2023/10/28
+- The Personal MBA: Master the Art of Business | Josh Kaufman | tilføjet 2023/10/28
+- Grit: The Power of Passion and Perseverance | Angela Duckworth | tilføjet 2023/10/28
+- The Book You Wish Your Parents Had Read [and Your Children Will Be Glad That You Did] | Philippa Perry | tilføjet 2023/10/28
+- The Selfish Gene | Richard Dawkins | tilføjet 2023/10/27
+- The Hidden Dimension | Edward T. Hall | tilføjet 2023/10/27
+- The Dance of Life: The Other Dimension of Time | Edward T. Hall | tilføjet 2023/10/27
+- Caliban and the Witch: Women, the Body and Primitive Accumulation | Silvia Federici | tilføjet 2023/10/27
+- Six Not So Easy Pieces: Einstein's Relativity, Symmetry, and Space-Time | Richard P. Feynman | tilføjet 2023/10/26
+- Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher | Richard P. Feynman | tilføjet 2023/10/26
+- Daniels' Running Formula | Jack Daniels | tilføjet 2023/10/20
+- How to Change Your Mind: The New Science of Psychedelics | Michael Pollan | tilføjet 2023/10/16
+- The 4-Hour Body: An Uncommon Guide to Rapid Fat-Loss, Incredible Sex, and Becoming Superhuman | Timothy Ferriss | tilføjet 2023/10/16
+- Originals: How Non-Conformists Move the World | Adam  Grant | tilføjet 2023/10/16
+- After On: A Novel of Silicon Valley | Rob  Reid | tilføjet 2023/10/09
+- Exercised: Why Something We Never Evolved to Do Is Healthy and Rewarding | Daniel E. Lieberman | tilføjet 2023/09/13
+- Emotional Intelligence Habits | Travis Bradberry | tilføjet 2023/09/11
+- Hidden Potential: The Science of Achieving Greater Things | Adam  Grant | tilføjet 2023/09/11
+- The Inner Citadel: The Meditations of Marcus Aurelius | Pierre Hadot | tilføjet 2023/08/30
+- What Is Ancient Philosophy? | Pierre Hadot | tilføjet 2023/08/30
+- The Club: Johnson, Boswell, and the Friends Who Shaped an Age | Leo Damrosch | tilføjet 2023/08/27
+- Don't Sweat the Small Stuff ... and It's All Small Stuff: Simple Ways to Keep the Little Things From Taking Over Your Life | Richard Carlson | tilføjet 2023/08/21
+- Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets (Incerto) | Nassim Nicholas Taleb | tilføjet 2023/08/21
+- How to Become a Rainmaker: The Rules for Getting and Keeping Customers and Clients | Jeffrey J. Fox | tilføjet 2023/08/18
+- Start with NO...The Negotiating Tools that the Pros Don't Want You to Know | Jim Camp | tilføjet 2023/08/17
+- The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change | Stephen R. Covey | tilføjet 2023/08/13
+- The Martian | Andy Weir | tilføjet 2023/07/21
+- Living with a SEAL: 31 Days Training with the Toughest Man on the Planet | Jesse Itzler | tilføjet 2023/07/19
+- Tao Te Ching | Lao Tzu | tilføjet 2023/07/05
+- Helgoland: Making Sense of the Quantum Revolution | Carlo Rovelli | tilføjet 2023/06/15
+- Charlie Munger: The Complete Investor (Columbia Business School Publishing) | Tren Griffin | tilføjet 2023/06/15
+- Træk Vejret | Stig Åvall Severinsen | tilføjet 2023/05/30
+- How to Be Perfect: The Correct Answer to Every Moral Question | Michael Schur | tilføjet 2023/05/30
+- Working Backwards: Insights, Stories, and Secrets from Inside Amazon | Colin Bryar | tilføjet 2023/05/02
+- Antifragile: Things That Gain from Disorder | Nassim Nicholas Taleb | tilføjet 2023/03/05
+- Be Water, My Friend: The Teachings of Bruce Lee | Shannon Lee | tilføjet 2023/02/21
+- The 4-Hour Chef: The Simple Path to Cooking Like a Pro, Learning Anything, and Living the Good Life | Timothy Ferriss | tilføjet 2023/02/20
+- Blindspot: Hidden Biases of Good People | Mahzarin R. Banaji | tilføjet 2023/02/19
+- Stealing Fire: How Silicon Valley, the Navy SEALs, and Maverick Scientists Are Revolutionizing the Way We Live and Work | Steven Kotler | tilføjet 2023/02/19
+- Good Strategy Bad Strategy: The Difference and Why It Matters | Richard P. Rumelt | tilføjet 2023/02/14
+- How to Avoid a Climate Disaster: The Solutions We Have and the Breakthroughs We Need | Bill  Gates | tilføjet 2023/02/14
+- Why We Sleep: Unlocking the Power of Sleep and Dreams | Matthew Walker | tilføjet 2023/02/14
+- How to Be a Stoic: Using Ancient Philosophy to Live a Modern Life | Massimo Pigliucci | tilføjet 2023/02/14
+- The Laws of Human Nature | Robert Greene | tilføjet 2023/02/14
+- Homo Deus: A History of Tomorrow | Yuval Noah Harari | tilføjet 2023/02/14
+- Meditations | Marcus Aurelius | tilføjet 2023/02/14
+- Founders at Work: Stories of Startups' Early Days | Jessica Livingston | tilføjet 2023/02/14
+- The Checklist Manifesto: How to Get Things Right | Atul Gawande | tilføjet 2023/02/14
+- Extreme Ownership: How U.S. Navy SEALs Lead and Win | Jocko Willink | tilføjet 2023/02/14
+- The Art of War | Sun Tzu | tilføjet 2023/02/14
+- The 48 Laws of Power | Robert Greene | tilføjet 2023/02/14
+- Outliers: The Story of Success | Malcolm Gladwell | tilføjet 2023/02/14

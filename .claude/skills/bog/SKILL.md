@@ -8,11 +8,11 @@ description: Johans læsesession. Han fortæller hvor langt han er i en bog, hva
 Chatten er samtalen om bogen. Filen er hukommelsen.
 
 ## 1. Find bogen
-- Find filen i `books/`. Er bogen ny: opret den efter samme skabelon som `books/the-thinking-machine.md`, tilføj den i `shelf.md` som "i gang", og spørg kort, hvorfor han har valgt den.
-- Læs bogens fil (især de seneste sessioner), de begreber den henviser til, og det aktive spor i `tracks/`.
+- Find filen i `books/`. Er bogen ny: opret den ud fra `books/_skabelon.md`, sæt den under "Læser nu" i `queue.md` og under "Efter eksporten" i `shelf.md`, og spørg kort, hvorfor han har valgt den.
+- Læs bogens fil (især de seneste sessioner), de begreber den henviser til, og `me/taste.md`.
 
 ## 2. Hvor er han
-- Hvis han ikke har sagt det: spørg, hvor langt han er (kapitel eller procent), og hvad der optog ham.
+- Hvis han ikke har sagt det: spørg, hvor langt han er (kapitel, procent eller timer tilbage af lydbogen), og hvad der optog ham.
 - Gå ikke foran ham i bogen. Afslør ikke, hvad der sker senere, medmindre han beder om det.
 
 ## 3. Snak om det
@@ -28,9 +28,10 @@ Chatten er samtalen om bogen. Filen er hukommelsen.
 - En linje i `log/ÅÅÅÅ-MM.md`.
 - Commit og push til main.
 
-## Når bogen er færdig
-1. Spørg (alle på én gang, kort): Hvad tager du med? Hvad var mindre godt? Vurdering 1 til 5? Hvem skulle læse den?
-2. Skriv "Vurdering" i bogens fil, sæt status til "læst" med dato, og opdater `shelf.md`.
-3. Gennemgå bogens begreber. Er der nogen, han ikke har genfortalt endnu, så tilbyd en kort runde.
-4. Nævn 1 til 2 bøger, der naturligt kunne komme bagefter, og læg dem i `queue.md`, hvis han vil.
-5. Commit og push.
+## Når bogen er færdig, droppet eller på pause
+1. Spørg (alle på én gang, kort): Hvad tager du med? Hvad var mindre godt? Rating 1 til 5? Dommen i én sætning?
+2. Udfyld bogens hoved (afsluttet/droppet, rating, dom), og opdater `queue.md` og `shelf.md`.
+3. Nyt om hans smag (hvorfor han droppede den, hvad der ramte): skriv det i `me/taste.md`.
+4. Gennemgå bogens begreber. Er der nogen, han ikke har genfortalt endnu, så tilbyd en kort runde.
+5. Foreslå det næste efter reglerne i CLAUDE.md ("Når han vil have forslag"). Ét klart bud, højst to.
+6. Commit og push.
