@@ -1,8 +1,8 @@
 # CPU vs. GPU
 
-- **Status:** forklaret (3. dec. 2026), ikke genfortalt endnu
+- **Status:** forklaret, delvist genfortalt (3. dec. 2026). Mangler: hvorfor GPU'en er bedre til AI.
 - **Dukker op i:** [The Thinking Machine](../books/the-thinking-machine.md)
-- **Hænger sammen med:** [CUDA](cuda.md)
+- **Hænger sammen med:** [CUDA](cuda.md), [Moore's Law og chippens grænser](moores-law.md)
 
 Status-trappen: *forklaret* (Claude har forklaret det) → *genfortalt* (Johan har forklaret det tilbage) → *sidder* (han kan bruge det i en ny sammenhæng).
 
@@ -31,7 +31,8 @@ En CPU er bygget til at lave én ting ad gangen meget hurtigt og træffe mange b
 - I 2012 blev AlexNet trænet på to Nvidia-grafikkort til spil og knuste konkurrenterne i billedgenkendelse. Det regnes ofte som startskuddet til den moderne AI-bølge.
 
 ## Mine ord (Johans genfortælling)
-- (mangler)
+- 2026-12-03: "En computer har både en CPU, som er hjernen, og en GPU til at rendere grafik, og de er bygget forskelligt."
+- Rettet samme dag: Han troede, at CPU'en har en særlig grænse for antal transistorer. Det er ikke rigtigt. Begge er lavet af de samme transistorer på de samme fabrikker og rammer de samme fysiske grænser. Forskellen er, hvad de bruger transistorerne til. Se [moores-law](moores-law.md).
 
 ## Åbne spørgsmål
 - (udfyldes)

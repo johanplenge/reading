@@ -7,7 +7,7 @@
 - Afsluttet / droppet / pause:
 - Rating:
 - Johans dom i én sætning:
-- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md)
+- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md), [Moore's Law](../concepts/moores-law.md)
 
 ## Hvorfor han valgte den
 - Anbefalet 23. nov. 2026 i den tidligere læsechat: en founder-saga i stil med *Shoe Dog* (5/5), let at følge på løbeturen.
@@ -21,6 +21,7 @@
 - Spørgsmål: Hvorfor kan man ikke gøre det samme på en CPU? Hvad er parallel computing? Hvor spiller CUDA ind? Ønskede tidslinjen forklaret, som til en 10-årig.
 - Hørt i lydbogen: "Cooper" = CUDA, "Alex Project" = AlexNet.
 - Præcisering: Nvidia kæmpede ikke mod Intel om CPU'en. De valgte et marked ved siden af Intels: grafik, hvor der var mange konkurrenter.
+- Opfølgning: Bliver Nvidias chips fysisk større for at give mere regnekraft? Koblede selv til Moore's Law. Misforståelse rettet: grænsen for transistorer gælder både CPU og GPU. Se [moores-law](../concepts/moores-law.md).
 
 ## Idéer og personer vi har gravet i
 
