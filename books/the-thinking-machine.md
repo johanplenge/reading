@@ -40,6 +40,7 @@
 - "I alle de år, hvor det ikke har gået godt resultatmæssigt, har jeg fokuseret på at dygtiggøre mig som CEO og menneske, så jeg er klar til at gribe muligheden, den dag den kommer." Derfor træner han hver dag, gør hårde ting og er draget af udholdenhedssport og ekstreme personligheder.
 
 - Svar på "hvordan ved du, at markedet kommer?": "Det ved jeg heller ikke." Hvis det aldrig lykkes, tager han træningen og erfaringerne med til næste projekt. De er blevet ved, fordi der altid har været en ny tilgang at teste og tweake. Hans "AlexNet-øjeblik": med AI kan Tattoodo nu levere skræddersyede løsninger til studier og blive deres betalingssystem. Det var ikke muligt for få år siden (begrænsede tech-ressourcer, en industri præget af kontanter). Forskellen til konkurrenterne er den rækkevidde og distribution, Tattoodo har bygget over 13 år: leads og eksponering, som studierne ikke kan skaffe selv. Mål: de første 25 studier i drift i 2027, hvilket gør driften profitabel.
+- Hvad skal de første 5 studier vise, før han går all in? "At de betaler og bliver." Åbent: hvor længe er "bliver", og hvor mange af 5 skal gøre det?
 - Parallellen til Nvidia (min kobling): distributionen er hans CUDA, det han har bygget i årevis, før det blev guld værd. Et betalingssystem giver skiftomkostninger, ligesom CUDA gør.
 
 ## Forbindelser til andre bøger
