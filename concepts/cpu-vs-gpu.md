@@ -2,6 +2,7 @@
 
 - **Status:** forklaret (3. dec. 2026), ikke genfortalt endnu
 - **Dukker op i:** [The Thinking Machine](../books/the-thinking-machine.md)
+- **Hænger sammen med:** [CUDA](cuda.md)
 
 Status-trappen: *forklaret* (Claude har forklaret det) → *genfortalt* (Johan har forklaret det tilbage) → *sidder* (han kan bruge det i en ny sammenhæng).
 
@@ -17,9 +18,16 @@ En CPU er bygget til at lave én ting ad gangen meget hurtigt og træffe mange b
 - En stor GPU har tusindvis af simple kerner (et RTX 4090-grafikkort har ca. 16.000). De er optimeret til høj **throughput**: få flest mulige svar pr. sekund i alt.
 - Grafik passer perfekt til GPU'en: hver pixel på skærmen beregnes med den samme formel, uafhængigt af de andre. Millioner af pixels, samme regnestykke.
 
+## Lag 3: hvorfor kan CPU'en ikke bare gøre det samme?
+- Den kan godt. Det er den samme matematik. Den er bare langt langsommere til netop den slags arbejde, fordi der kun er få kerner til at dele opgaven.
+- Analogi: 10.000 regneark med simple gangestykker. 8 professorer mod 10.000 skolebørn. Hver professor er hurtigere pr. ark, men børnene er færdige længe før.
+- Omvendt: én svær opgave, hvor hvert skridt afhænger af det forrige (som en opskrift, eller at køre Windows og Excel). Den kan ikke deles ud, og så vinder professorerne. Derfor har en computer stadig brug for begge dele.
+- Hvorfor ikke bare give CPU'en tusind kerner? Pladsen på chippen er begrænset. CPU'en bruger sin plads på at være klog (cache, forudsigelse, styring). GPU'en bruger sin plads på mange simple regneenheder. Med samme chipstørrelse vælger man mellem få kloge og mange simple.
+- Parallel computing betyder bare: del opgaven op i bidder, der kan løses samtidig, fordi ingen bid venter på en anden. Det virker kun, når opgaven kan deles sådan.
+
 ## Hvorfor det betyder noget (Jensens væddemål)
 - Et neuralt netværk er langt hen ad vejen kæmpe matrixmultiplikationer: milliarder af små gange-og-læg-sammen-regnestykker, der kan laves samtidig. Det er den samme slags arbejde som grafik.
-- Nvidia lavede CUDA (2006 til 2007), så man kunne programmere GPU'en til andet end spil.
+- Nvidia lavede [CUDA](cuda.md) (2006 til 2007), så man kunne programmere GPU'en til andet end spil.
 - I 2012 blev AlexNet trænet på to Nvidia-grafikkort til spil og knuste konkurrenterne i billedgenkendelse. Det regnes ofte som startskuddet til den moderne AI-bølge.
 
 ## Mine ord (Johans genfortælling)

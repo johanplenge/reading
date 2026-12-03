@@ -7,7 +7,7 @@
 - Afsluttet / droppet / pause:
 - Rating:
 - Johans dom i én sætning:
-- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md)
+- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md)
 
 ## Hvorfor han valgte den
 - Anbefalet 23. nov. 2026 i den tidligere læsechat: en founder-saga i stil med *Shoe Dog* (5/5), let at følge på løbeturen.
@@ -17,9 +17,20 @@
 - Svært at forstå forskellen på CPU og GPU. Første forklaring givet med analogien professorer mod stadion med lommeregnere. Se [cpu-vs-gpu](../concepts/cpu-vs-gpu.md).
 
 ### 2026-12-03 (efter kap. 13, Superintelligence)
-- Session startet. (udfyldes)
+- Johans egen opsummering: Nvidia kæmpede i et chipmarked, hvor Intel dominerede, fandt gamer-segmentet og lavede GPU'er. Forskere opdagede, at GPU'erne var bedre til udregninger, og brugte dem til research. Det førte til neurale netværk, AlexNet på Nvidia-GPU'er, softwaren CUDA og til sidst Jensens store væddemål på AI. "Super spændende."
+- Spørgsmål: Hvorfor kan man ikke gøre det samme på en CPU? Hvad er parallel computing? Hvor spiller CUDA ind? Ønskede tidslinjen forklaret, som til en 10-årig.
+- Hørt i lydbogen: "Cooper" = CUDA, "Alex Project" = AlexNet.
+- Præcisering: Nvidia kæmpede ikke mod Intel om CPU'en. De valgte et marked ved siden af Intels: grafik, hvor der var mange konkurrenter.
 
 ## Idéer og personer vi har gravet i
+
+### Tidslinjen (min opsummering, ikke bogens kapitelinddeling)
+- **1993:** Jensen Huang, Chris Malachowsky og Curtis Priem starter Nvidia. CPU'en er Intels domæne. Nvidia laver chips til grafik.
+- **1999:** GeForce 256 markedsføres som "verdens første GPU". Gamere vil have pænere spil, så GPU'erne får flere og flere regneenheder.
+- **Start 2000'erne:** forskere opdager, at grafikkort er lynhurtige til simpel matematik, men må forklæde deres tal som billeder.
+- **2006 til 2007:** CUDA. GPU'en kan nu programmeres til alt muligt, og Nvidia lægger det i alle kort.
+- **2012:** AlexNet (Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton, Toronto) vinder billedgenkendelseskonkurrencen ImageNet med stor margin. Trænet på to Nvidia-gamerkort (GTX 580) på ca. 5 til 6 dage.
+- **Derefter:** Jensen satser virksomheden på AI.
 
 ## Hans egne refleksioner og koblinger
 
