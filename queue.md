@@ -29,6 +29,8 @@ Senest opdateret: 3. december 2026. Spørg Johan, hvad der har ændret sig siden
 
 ## Andre bud vi har drøftet
 
+- **Efter The Thinking Machine:** *The Innovator's Dilemma* (Christensen, på hans liste). Jensen henviser til den. Forbehold: den er akademisk og tæt, og han droppede *Competing Against Luck* af samme forfatter. Måske bedre som opsummering eller podcast end som hel bog. (3. dec. 2026)
+
 - **Udholdenhed:** *The Rise of the Ultra Runners* (på hans liste)
 - **Mening:** *The Surrender Experiment* (Michael Singer). Han gav begge Singers andre bøger 5/5.
 - **Ledelse:** *Creativity, Inc.* (Ed Catmull, på hans liste). *Amp It Up* (Frank Slootman) er vi i tvivl om: rene operator-bøger ender ofte på 3 stjerner hos ham.

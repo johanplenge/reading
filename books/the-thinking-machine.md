@@ -36,9 +36,14 @@
 - **Derefter:** Jensen satser virksomheden på AI.
 
 ## Hans egne refleksioner og koblinger
+- 2026-12-03, om CUDA-væddemålet: "Jeg har drevet Tattoodo i 13 år som en underskudsforretning og ventet på, at markedet skulle være klar, så for mig giver det god mening." Jensen henviser til Clayton Christensens *The Innovator's Dilemma* (byg til i morgen, undgå at blive overhalet). Da han så forskere bruge Nvidia-chips til banebrydende AI-resultater, gik han all in med det samme, som om det var den mulighed, han havde ventet på. Johan hæfter sig ved, at Jensen kalder det "once in a lifetime opportunity". Det resonerer stærkt med ham.
+- "I alle de år, hvor det ikke har gået godt resultatmæssigt, har jeg fokuseret på at dygtiggøre mig som CEO og menneske, så jeg er klar til at gribe muligheden, den dag den kommer." Derfor træner han hver dag, gør hårde ting og er draget af udholdenhedssport og ekstreme personligheder.
 
 ## Forbindelser til andre bøger
 - *Shoe Dog*, *Build*, *Zero to One*: founder-historier han har givet 4 til 5 stjerner.
+- *Great by Choice* (Collins, 4/5): "return on luck", "fire bullets, then cannonballs" og "20 mile march" passer direkte på Nvidia og på Johans egen filosofi.
+- *The Innovator's Dilemma* (Christensen): Jensen henviser til den. Står på Johans vil-læse-liste.
+- *The Comfort Crisis*: misogi-reglerne (gør det hårdt, dø ikke) som billede på at gå all in uden at sprænge sig selv.
 
 ## Citater
 
