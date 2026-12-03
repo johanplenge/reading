@@ -21,6 +21,8 @@
 - Spørgsmål: Hvorfor kan man ikke gøre det samme på en CPU? Hvad er parallel computing? Hvor spiller CUDA ind? Ønskede tidslinjen forklaret, som til en 10-årig.
 - Hørt i lydbogen: "Cooper" = CUDA, "Alex Project" = AlexNet.
 - Præcisering: Nvidia kæmpede ikke mod Intel om CPU'en. De valgte et marked ved siden af Intels: grafik, hvor der var mange konkurrenter.
+- Genfortalte CPU vs. GPU med egne ord. Korrekt i kernen, så begrebet står nu som genfortalt.
+- Huskede "en Google-supercomputer med vist nok 40.000 GPU'er" (?). Ikke bekræftet. Måske en sammenblanding med Google Brains katteforsøg fra 2012 (16.000 CPU-kerner), som Nvidia/Stanford gentog med 12 GPU'er. Tjek i bogen.
 - Opfølgning: Bliver Nvidias chips fysisk større for at give mere regnekraft? Koblede selv til Moore's Law. Misforståelse rettet: grænsen for transistorer gælder både CPU og GPU. Se [moores-law](../concepts/moores-law.md).
 
 ## Idéer og personer vi har gravet i
@@ -41,3 +43,4 @@
 ## Citater
 
 ## Usikkerheder
+- Hvilket Google-eksempel med "40.000" bogen nævner (se session 3. dec.).

@@ -1,6 +1,6 @@
 # CPU vs. GPU
 
-- **Status:** forklaret, delvist genfortalt (3. dec. 2026). Mangler: hvorfor GPU'en er bedre til AI.
+- **Status:** genfortalt (3. dec. 2026)
 - **Dukker op i:** [The Thinking Machine](../books/the-thinking-machine.md)
 - **Hænger sammen med:** [CUDA](cuda.md), [Moore's Law og chippens grænser](moores-law.md)
 
@@ -25,6 +25,16 @@ En CPU er bygget til at lave én ting ad gangen meget hurtigt og træffe mange b
 - Hvorfor ikke bare give CPU'en tusind kerner? Pladsen på chippen er begrænset. CPU'en bruger sin plads på at være klog (cache, forudsigelse, styring). GPU'en bruger sin plads på mange simple regneenheder. Med samme chipstørrelse vælger man mellem få kloge og mange simple.
 - Parallel computing betyder bare: del opgaven op i bidder, der kan løses samtidig, fordi ingen bid venter på en anden. Det virker kun, når opgaven kan deles sådan.
 
+## Lag 4: hvor mange gange hurtigere?
+- Man kan kun sammenligne på én bestemt slags arbejde: regnestykker, der kan deles ud. Målet hedder FLOPS (regnestykker med kommatal pr. sekund).
+- Groft skøn (min baggrundsviden, størrelsesorden): en H100 når ca. 1.000 billioner AI-regnestykker pr. sekund med de tal, AI bruger. En topmoderne server-CPU når nogle få til ca. 10 billioner. Altså omkring 100 gange mere på AI-arbejde. På opgaver, der ikke kan deles ud, er CPU'en hurtigere.
+- Hukommelsen tæller også: GPU'en kan hente data flere gange hurtigere ind end CPU'en, og det er ofte den egentlige flaskehals.
+- Konkret eksempel fra 2012 til 2013: Google Brain lærte et netværk at genkende katte i YouTube-videoer på ca. 1.000 computere med 16.000 CPU-kerner. Kort efter gentog Andrew Ng og Bryan Catanzaro (Nvidia) det med 3 computere og 12 GPU'er.
+
+## Lag 5: mange GPU'er sammen
+- 40.000 GPU'er giver ikke 40.000 gange så meget som én CPU, men op mod 40.000 gange én GPU. Og ikke helt, fordi GPU'erne hele tiden skal udveksle resultater. Forbindelserne imellem (tunnelerne mellem stadionerne) bliver flaskehalsen. Derfor sælger Nvidia også netværk og hele serverskabe.
+- Google bruger mest sine egne AI-chips (TPU), ikke Nvidias. Meta, Microsoft/OpenAI og xAI har bygget klynger med titusinder til over hundrede tusinde Nvidia-GPU'er.
+
 ## Hvorfor det betyder noget (Jensens væddemål)
 - Et neuralt netværk er langt hen ad vejen kæmpe matrixmultiplikationer: milliarder af små gange-og-læg-sammen-regnestykker, der kan laves samtidig. Det er den samme slags arbejde som grafik.
 - Nvidia lavede [CUDA](cuda.md) (2006 til 2007), så man kunne programmere GPU'en til andet end spil.
@@ -32,7 +42,8 @@ En CPU er bygget til at lave én ting ad gangen meget hurtigt og træffe mange b
 
 ## Mine ord (Johans genfortælling)
 - 2026-12-03: "En computer har både en CPU, som er hjernen, og en GPU til at rendere grafik, og de er bygget forskelligt."
-- Rettet samme dag: Han troede, at CPU'en har en særlig grænse for antal transistorer. Det er ikke rigtigt. Begge er lavet af de samme transistorer på de samme fabrikker og rammer de samme fysiske grænser. Forskellen er, hvad de bruger transistorerne til. Se [moores-law](moores-law.md).
+- 2026-12-03, anden runde: "En CPU er designet til meget komplekse opgaver, men kan kun foretage færre på én gang (8 professorer). En GPU kan foretage tusinder af simple regnestykker på én gang (stadion). Derfor er den velegnet til AI, hvor det handler om at træne på kæmpe datamængder, og det ville tage alt for lang tid med CPU. Man kan gøre stadionet større ved at forbinde GPU'er." Korrekt i kernen. Rettet: skalering er ikke lineær, og AI kræver tre ting: data, regnekraft og bedre algoritmer.
+- Rettet i første runde: Han troede, at CPU'en har en særlig grænse for antal transistorer. Det er ikke rigtigt. Begge er lavet af de samme transistorer på de samme fabrikker og rammer de samme fysiske grænser. Forskellen er, hvad de bruger transistorerne til. Se [moores-law](moores-law.md).
 
 ## Åbne spørgsmål
 - (udfyldes)
