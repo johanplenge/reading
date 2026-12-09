@@ -17,6 +17,12 @@ Hvor den halter: rytterne bliver trætte og holder pause. GPU'erne kører, så l
 - En klynge med 100.000 GPU'er (fx xAI's Colossus) bruger ca. 100 til 150 megawatt. Over et år er det ca. 1,3 TWh, eller omkring 4 % af hele Danmarks elforbrug (ca. 35 TWh).
 - Træning (at bygge modellen) er én stor, lang omgang. Brug (inference: hver gang nogen spørger ChatGPT) er små portioner, men milliarder af gange. Det er brugen, der vokser hurtigst.
 
+## Fysisk størrelse på en H100 (spurgt 9. dec. 2026)
+- Selve chippen (die): ca. 814 mm², knap 3 x 3 cm. Et frimærke.
+- Som kort i en almindelig server (PCIe): ca. 27 cm langt, to pladser bredt. Som et stort gamer-grafikkort.
+- I et datacenter sidder de oftest 8 sammen i én server (DGX H100): ca. 130 kg, op til ca. 10 kW. Det svarer til at have to-tre elkedler kørende konstant.
+- Pointe: lille chip, stor varme. Det meste af kassen er køling og strømforsyning.
+
 ## Lag 3: klimaet (min baggrundsviden, ikke bogens)
 - IEA (Energy and AI, april 2025): datacentre brugte ca. 415 TWh i 2024, ca. 1,5 % af verdens strøm. Forventet ca. 945 TWh i 2030, cirka det Japan bruger i dag.
 - CO2: ca. 180 mio. tons i dag, omkring 0,5 % af verdens energirelaterede udledning. Til sammenligning står fly for ca. 2,5 %.
