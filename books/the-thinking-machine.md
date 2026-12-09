@@ -7,7 +7,7 @@
 - Afsluttet / droppet / pause:
 - Rating:
 - Johans dom i én sætning:
-- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md), [Moore's Law](../concepts/moores-law.md)
+- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md), [Moore's Law](../concepts/moores-law.md), [AI og strøm](../concepts/ai-og-strom.md)
 
 ## Hvorfor han valgte den
 - Anbefalet 23. nov. 2026 i den tidligere læsechat: en founder-saga i stil med *Shoe Dog* (5/5), let at følge på løbeturen.
@@ -26,6 +26,7 @@
 - Opfølgning: Bliver Nvidias chips fysisk større for at give mere regnekraft? Koblede selv til Moore's Law. Misforståelse rettet: grænsen for transistorer gælder både CPU og GPU. Se [moores-law](../concepts/moores-law.md).
 ### 2026-12-09 (efter kapitlet Power)
 - Færdig med kapitlet *Power*. Kapitelnummer ikke bekræftet (?).
+- Forstod ikke sammenhængen: hvordan kan GPU'er og datacentre bruge så meget strøm, og har det virkelig så stor betydning for klimaet? Forklaret, se [ai-og-strom](../concepts/ai-og-strom.md).
 
 ## Idéer og personer vi har gravet i
 
