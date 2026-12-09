@@ -20,7 +20,7 @@ Hvor den halter: rytterne bliver trætte og holder pause. GPU'erne kører, så l
 ## Fysisk størrelse på en H100 (spurgt 9. dec. 2026)
 - Selve chippen (die): ca. 814 mm², knap 3 x 3 cm. Et frimærke.
 - Som kort i en almindelig server (PCIe): ca. 27 cm langt, to pladser bredt. Som et stort gamer-grafikkort.
-- I et datacenter sidder de oftest 8 sammen i én server (DGX H100): ca. 130 kg, op til ca. 10 kW. Det svarer til at have to-tre elkedler kørende konstant.
+- I et datacenter sidder de oftest 8 sammen i én server (DGX H100): ca. 130 kg, op til ca. 10 kW. Det svarer til at have tre-fire elkedler kørende konstant.
 - Pointe: lille chip, stor varme. Det meste af kassen er køling og strømforsyning.
 
 ## Lag 3: klimaet (min baggrundsviden, ikke bogens)
