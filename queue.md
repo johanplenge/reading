@@ -4,7 +4,7 @@ Senest opdateret: 3. december 2026. Spørg Johan, hvad der har ændret sig siden
 
 ## Læser nu
 
-- **[The Thinking Machine](books/the-thinking-machine.md)** (Stephen Witt), lydbog: færdig med kap. 13 (3. dec. 2026). Svært: CPU vs. GPU.
+- **[The Thinking Machine](books/the-thinking-machine.md)** (Stephen Witt), lydbog: færdig med kapitlet *Power* (9. dec. 2026). Svært: CPU vs. GPU.
 
 ## Senest afsluttet
 

@@ -3,7 +3,7 @@
 - Undertitel: Jensen Huang, Nvidia, and the World's Most Coveted Microchip (2025)
 - Format: lydbog (bekræftet 3. dec. 2026)
 - Startet: ca. nov./dec. 2026
-- Hvor langt: færdig med kapitel 13, *Superintelligence* (3. dec. 2026)
+- Hvor langt: færdig med kapitlet *Power* (kapitelnummer ukendt, 9. dec. 2026)
 - Afsluttet / droppet / pause:
 - Rating:
 - Johans dom i én sætning:
@@ -24,6 +24,8 @@
 - Genfortalte CPU vs. GPU med egne ord. Korrekt i kernen, så begrebet står nu som genfortalt.
 - Huskede "en Google-supercomputer med vist nok 40.000 GPU'er" (?). Ikke bekræftet. Måske en sammenblanding med Google Brains katteforsøg fra 2012 (16.000 CPU-kerner), som Nvidia/Stanford gentog med 12 GPU'er. Tjek i bogen.
 - Opfølgning: Bliver Nvidias chips fysisk større for at give mere regnekraft? Koblede selv til Moore's Law. Misforståelse rettet: grænsen for transistorer gælder både CPU og GPU. Se [moores-law](../concepts/moores-law.md).
+### 2026-12-09 (efter kapitlet Power)
+- Færdig med kapitlet *Power*. Kapitelnummer ikke bekræftet (?).
 
 ## Idéer og personer vi har gravet i
 
@@ -52,4 +54,5 @@
 ## Citater
 
 ## Usikkerheder
+- Hvilket nummer kapitlet *Power* har (nævnt 9. dec.).
 - Hvilket Google-eksempel med "40.000" bogen nævner (se session 3. dec.).
