@@ -33,6 +33,13 @@ Hvor den halter: rytterne bliver trætte og holder pause. GPU'erne kører, så l
 ## Hvorfor det betyder noget
 - Strøm er blevet flaskehalsen for AI, ikke kun chips. Nvidias nye chips sælges også på "mere regnekraft pr. watt".
 
+## Lag 4: konkurrencen flytter sig til regnekraft pr. watt (10. dec. 2026)
+- Johans egen slutning: når strøm er flaskehalsen, konkurrerer man på regnekraft pr. watt. Rigtigt.
+- Har et datacenter fx 100 MW, er strømmen fast. Det, der kan stige, er hvor meget AI-arbejde (tokens) man får ud af hver watt. Mere pr. watt betyder mere at sælge fra samme hal. Jensen har argumenteret i den retning (min viden, ikke tjekket i bogen).
+- Det er ikke kun chippen: også netværket mellem GPU'erne, væskekøling og software (CUDA-optimeringer). Derfor sælger Nvidia hele serverskabe.
+- Truslen mod Nvidia: specialchips (Googles TPU, Amazons Trainium), der kun kan én slags arbejde, men kan være mere effektive til netop det.
+- Jevons' paradoks: når noget bliver mere effektivt og billigere, bruger man ofte mere af det i alt. Mere effektive chips betyder derfor ikke nødvendigvis mindre strømforbrug.
+
 ## Mine ord
 10. dec. 2026, tæt på ordret: "GPU'er er chips, som har milliarder af små transistorkontakter, som alle sammen kræver strøm. I forhold til supercomputere og datacentre har man knækket flaskehalsen med de parallelle computere, så man kan blive ved med at sætte systemer sammen med flere GPU'er til at køre al den regnekraft. Nu er flaskehalsen, om man kan få nok strøm ind til at power datacentrene."
 
@@ -42,4 +49,5 @@ Præciseringer:
 - Det svære er ikke kun at der findes strøm nok i alt, men at få rigtig meget strøm frem til ét sted hurtigt. En ny nettilslutning kan tage flere år. Derfor bygger nogle deres egne gasturbiner ved datacentret eller laver aftaler om atomkraft.
 
 ## Åbne spørgsmål
+- Ser Johan Jevons' paradoks i sin egen verden?
 - Hvad siger bogen præcist om strøm og klima i kapitlet *Power*?
