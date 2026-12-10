@@ -1,13 +1,14 @@
 # Kø: nu, næste og pause
 
-Senest opdateret: 3. december 2026. Spørg Johan, hvad der har ændret sig siden.
+Senest opdateret: 10. december 2026. Spørg Johan, hvad der har ændret sig siden.
 
 ## Læser nu
 
-- **[The Thinking Machine](books/the-thinking-machine.md)** (Stephen Witt), lydbog: færdig med kapitlet *Power* (9. dec. 2026). Svært: CPU vs. GPU.
+- (ingen lige nu, 10. dec. 2026)
 
 ## Senest afsluttet
 
+- **[The Thinking Machine](books/the-thinking-machine.md)** (Stephen Witt), lydbog, færdig 10. dec. 2026. 5/5. Slutningen om AI-risiko ramte.
 - **The Comfort Crisis** (Michael Easter), lydbog, nov. 2026. Kunne rigtig godt lide den, især rucking. Se [books/the-comfort-crisis.md](books/the-comfort-crisis.md).
 - **Endure** (Cameron Hanes), lydbog, sept. 2026. 4/5.
 - **Norwegian Wood** (Murakami), sept. 2026. 3/5.

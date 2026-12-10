@@ -3,11 +3,11 @@
 - Undertitel: Jensen Huang, Nvidia, and the World's Most Coveted Microchip (2025)
 - Format: lydbog (bekræftet 3. dec. 2026)
 - Startet: ca. nov./dec. 2026
-- Hvor langt: færdig med kapitlet *Power* (kapitelnummer ukendt, 9. dec. 2026)
-- Afsluttet / droppet / pause:
-- Rating:
+- Hvor langt: færdig (10. dec. 2026)
+- Afsluttet / droppet / pause: afsluttet 10. dec. 2026
+- Rating: 5/5 (også på Goodreads)
 - Johans dom i én sætning:
-- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md), [Moore's Law](../concepts/moores-law.md), [AI og strøm](../concepts/ai-og-strom.md)
+- Begreber: [CPU vs. GPU](../concepts/cpu-vs-gpu.md), [CUDA](../concepts/cuda.md), [Moore's Law](../concepts/moores-law.md), [AI og strøm](../concepts/ai-og-strom.md), [AI-risiko og p(doom)](../concepts/ai-risiko.md)
 
 ## Hvorfor han valgte den
 - Anbefalet 23. nov. 2026 i den tidligere læsechat: en founder-saga i stil med *Shoe Dog* (5/5), let at følge på løbeturen.
@@ -29,6 +29,10 @@
 - Forstod ikke sammenhængen: hvordan kan GPU'er og datacentre bruge så meget strøm, og har det virkelig så stor betydning for klimaet? Forklaret, se [ai-og-strom](../concepts/ai-og-strom.md).
 ### 2026-12-10 (stadig efter kapitlet Power)
 - Genfortalte strøm-sammenhængen: transistorer kræver strøm, parallelismen gjorde det muligt at skalere med flere GPU'er, og nu er strøm flaskehalsen. Rigtigt i kernen. Præciseret: strøm er én af flere flaskehalse, og det svære er at få strømmen frem til ét sted hurtigt. Se [ai-og-strom](../concepts/ai-og-strom.md).
+### 2026-12-10 (færdig)
+- Færdig, 5 stjerner. "Virkelig stærk." Især slutningen, hvor tonen bliver mørkere: Witt deler sin bekymring om AI, nogle af de mest indflydelsesrige AI-forskere er blevet bekymrede for, at AI kan udslette menneskeheden, mens Jensen giver det 0 % sandsynlighed.
+- Huskede "et parameter, der hedder P et eller andet" = p(doom). Og at OpenAI havde hævet risikoen fra lav til medium (deres Preparedness Framework).
+- Bad om argumenterne på begge sider. Forklaret, se [ai-risiko](../concepts/ai-risiko.md).
 
 ## Idéer og personer vi har gravet i
 
@@ -57,5 +61,7 @@
 ## Citater
 
 ## Usikkerheder
+- Hvilke tre forskere bogen nævner som bekymrede. En anmeldelse kalder dem "de tre mest citerede dataloger i live". Mit gæt: Hinton, Bengio og Sutskever (?). (10. dec. 2026)
+- Om OpenAI's "medium" i bogen er GPT-4o (overtalelse, aug. 2024) eller o1 (kemiske/biologiske våben, sept. 2024) (?).
 - Hvilket nummer kapitlet *Power* har (nævnt 9. dec.).
 - Hvilket Google-eksempel med "40.000" bogen nævner (se session 3. dec.).
