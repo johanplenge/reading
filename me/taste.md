@@ -23,6 +23,8 @@ Han synes selv, det kan være svært at vælge næste bog og ramme den rigtige g
 
 ## Mønstre
 
+- **Mistillid til skråsikkerhed (10. dec. 2026):** "Jeg er altid skeptisk, når nogen siger 0 %." Han tænker i sandsynligheder og kan lide forfattere, der indrømmer usikkerhed.
+
 - **Founder-saga med teknik og et mørkt efterspil (10. dec. 2026):** *The Thinking Machine* fik 5/5. Han blev ved trods svær teknik (CPU, CUDA, strøm), fordi Jensens væddemål spejler hans egen situation, og slutningens alvor om AI-risiko løftede bogen.
 
 - **Originalitet tæller (3. dec. 2026):** Elsker Jim Collins og hans tilgang. *Great by Choice* fik "kun" 4/5, fordi mange af begreberne allerede var kendt fra *Good to Great*. Samme mønster som med *Deep Work*: kender han budskabet i forvejen, falder bogen.

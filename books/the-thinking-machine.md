@@ -33,6 +33,8 @@
 - Færdig, 5 stjerner. "Virkelig stærk." Især slutningen, hvor tonen bliver mørkere: Witt deler sin bekymring om AI, nogle af de mest indflydelsesrige AI-forskere er blevet bekymrede for, at AI kan udslette menneskeheden, mens Jensen giver det 0 % sandsynlighed.
 - Huskede "et parameter, der hedder P et eller andet" = p(doom). Og at OpenAI havde hævet risikoen fra lav til medium (deres Preparedness Framework).
 - Bad om argumenterne på begge sider. Forklaret, se [ai-risiko](../concepts/ai-risiko.md).
+- Bekræftet af Johan: de tre bekymrede forskere i bogen er Hinton, Bengio og Sutskever. Han husker ikke, hvem der stod på den anden side ud over Jensen (måske LeCun (?)).
+- Hans egen p(doom): ved det ikke, "et eller andet sted imellem", men over 0. "Jeg er altid skeptisk, når nogen siger 0 %. Det virker naivt og arrogant at være så skråsikker." Samtidig kan ingen være helt sikre.
 
 ## Idéer og personer vi har gravet i
 
@@ -61,7 +63,7 @@
 ## Citater
 
 ## Usikkerheder
-- Hvilke tre forskere bogen nævner som bekymrede. En anmeldelse kalder dem "de tre mest citerede dataloger i live". Mit gæt: Hinton, Bengio og Sutskever (?). (10. dec. 2026)
+- Hvem bogen nævner som modpol til de bekymrede ud over Jensen. Måske LeCun (?).
 - Om OpenAI's "medium" i bogen er GPT-4o (overtalelse, aug. 2024) eller o1 (kemiske/biologiske våben, sept. 2024) (?).
 - Hvilket nummer kapitlet *Power* har (nævnt 9. dec.).
 - Hvilket Google-eksempel med "40.000" bogen nævner (se session 3. dec.).

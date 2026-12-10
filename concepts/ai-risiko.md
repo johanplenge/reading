@@ -5,7 +5,7 @@
 - **Hænger sammen med:** [AI og strøm](ai-og-strom.md), [CPU vs. GPU](cpu-vs-gpu.md)
 
 ## Kort sagt
-p(doom) er slang for "probability of doom": din personlige sandsynlighed for, at AI ender katastrofalt for menneskeheden. Det er ikke en målt størrelse, men et gæt, folk bruger til at vise, hvor bekymrede de er. Hinton har sagt ca. 10 til 20 %, Bengio har nævnt lignende tal, LeCun ca. 0, og Jensen Huang siger 0 (ifølge bogen).
+p(doom) er slang for "probability of doom": din personlige sandsynlighed for, at AI ender katastrofalt for menneskeheden. Det er ikke en målt størrelse, men et gæt, folk bruger til at vise, hvor bekymrede de er. I bogen er de bekymrede Hinton, Bengio og Sutskever. Hinton har sagt ca. 10 til 20 %, Bengio har nævnt lignende tal, LeCun ca. 0, og Jensen Huang siger 0 (ifølge bogen).
 
 ## Bekymringen i tre trin
 1. **Evnerne vokser hurtigere, end vi forstår dem.** Modellerne bliver ikke programmeret, de bliver trænet. Ingen kan læse sig til, hvad de "vil". Mere regnekraft (Nvidias chips) giver nye evner, som ikke var planlagt.
@@ -26,6 +26,9 @@ p(doom) er slang for "probability of doom": din personlige sandsynlighed for, at
 
 ## Analogi
 Et medicinalfirma, der tester et nyt stof: man ved ikke, om det er farligt, så man har faste tests og grænser for, hvornår det må komme på markedet. p(doom) er lægens mavefornemmelse. Preparedness-skalaen er testprotokollen.
+
+## Johans holdning (10. dec. 2026)
+- p(doom) et sted over 0, ikke fastlagt. Skeptisk over for alle, der er skråsikre, især 0 %.
 
 ## Mine ord (Johans genfortælling)
 - (mangler)
