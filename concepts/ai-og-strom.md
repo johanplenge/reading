@@ -1,6 +1,6 @@
 # AI, datacentre og strøm
 
-- **Status:** forklaret (9. dec. 2026)
+- **Status:** genfortalt (10. dec. 2026)
 - **Dukker op i:** [The Thinking Machine](../books/the-thinking-machine.md), kapitlet *Power*
 - **Hænger sammen med:** [CPU vs. GPU](cpu-vs-gpu.md), [Moore's Law og chippens grænser](moores-law.md)
 
@@ -34,7 +34,12 @@ Hvor den halter: rytterne bliver trætte og holder pause. GPU'erne kører, så l
 - Strøm er blevet flaskehalsen for AI, ikke kun chips. Nvidias nye chips sælges også på "mere regnekraft pr. watt".
 
 ## Mine ord
-(mangler)
+10. dec. 2026, tæt på ordret: "GPU'er er chips, som har milliarder af små transistorkontakter, som alle sammen kræver strøm. I forhold til supercomputere og datacentre har man knækket flaskehalsen med de parallelle computere, så man kan blive ved med at sætte systemer sammen med flere GPU'er til at køre al den regnekraft. Nu er flaskehalsen, om man kan få nok strøm ind til at power datacentrene."
+
+Præciseringer:
+- Det er især skiftene (tænd/sluk), der koster strøm, og al strømmen ender som varme. Derfor går en stor del af ekstra strøm til køling.
+- Parallelismen har ikke fjernet alle flaskehalse. Forbindelserne mellem GPU'erne (netværket), produktionen af chips og hukommelse (TSMC, HBM) og prisen sætter stadig grænser. Strøm er blevet en af de største, ikke den eneste.
+- Det svære er ikke kun at der findes strøm nok i alt, men at få rigtig meget strøm frem til ét sted hurtigt. En ny nettilslutning kan tage flere år. Derfor bygger nogle deres egne gasturbiner ved datacentret eller laver aftaler om atomkraft.
 
 ## Åbne spørgsmål
 - Hvad siger bogen præcist om strøm og klima i kapitlet *Power*?

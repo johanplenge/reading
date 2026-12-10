@@ -27,6 +27,8 @@
 ### 2026-12-09 (efter kapitlet Power)
 - Færdig med kapitlet *Power*. Kapitelnummer ikke bekræftet (?).
 - Forstod ikke sammenhængen: hvordan kan GPU'er og datacentre bruge så meget strøm, og har det virkelig så stor betydning for klimaet? Forklaret, se [ai-og-strom](../concepts/ai-og-strom.md).
+### 2026-12-10 (stadig efter kapitlet Power)
+- Genfortalte strøm-sammenhængen: transistorer kræver strøm, parallelismen gjorde det muligt at skalere med flere GPU'er, og nu er strøm flaskehalsen. Rigtigt i kernen. Præciseret: strøm er én af flere flaskehalse, og det svære er at få strømmen frem til ét sted hurtigt. Se [ai-og-strom](../concepts/ai-og-strom.md).
 
 ## Idéer og personer vi har gravet i
 
