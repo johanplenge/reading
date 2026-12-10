@@ -29,6 +29,13 @@ Et medicinalfirma, der tester et nyt stof: man ved ikke, om det er farligt, så 
 
 ## Johans holdning (10. dec. 2026)
 - p(doom) et sted over 0, ikke fastlagt. Skeptisk over for alle, der er skråsikre, især 0 %.
+- Tror ikke, udviklingen kan bremses (teknologisk determinisme). Regulering og ansvarlighed ja, men hans egen rolle er at bruge værktøjerne godt.
+
+## Kan teknologi bremses? (min modvægt)
+- **Atomvåben:** Kennedy frygtede i 1963 15 til 25 atommagter inden 1970'erne. I dag er der 9, bl.a. pga. ikke-spredningsaftalen fra 1968.
+- **Kloning og gensplejsning af mennesker:** teknisk muligt, men stort set stoppet af normer og love. Kineseren He Jiankui fik fængsel for at genredigere babyer i 2018.
+- **CFC-gasser (ozonlaget):** forbudt globalt med Montreal-protokollen i 1987.
+- Mønstret: teknologi stoppes sjældent helt, men den kan bremses og styres, især når den kræver noget, der er svært at skaffe. For AI er det chips og strøm, altså Nvidia.
 
 ## Mine ord (Johans genfortælling)
 - (mangler)
