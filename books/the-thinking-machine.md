@@ -38,6 +38,7 @@
 
 - Videre om AI-risiko: tror ikke, udviklingen kan bremses. "Der har ikke været nogen tidspunkter i historien, hvor man har kunnet bremse noget. Tingene går sin gang, og mennesket adapter", indtil et event, hvor det ikke gør (atomkrig, AI, en meteor). Man skal blive ved med at regulere, være ansvarlig og belyse risici, men "man får ikke så meget ud af ren gætteri". Han har ingen rolle med indflydelse og håber, at laboratorierne og Jensen bruger deres magt ordentligt. Hans eget svar: bruge værktøjerne til at uddanne sig, blive bedre og bidrage så positivt som muligt.
 - Min modvægt: historien har eksempler på teknologi, der blev bremset eller styret (atomvåben, menneskelig kloning, CFC-gasser). Stoppet nej, bremset og styret ja. Hans holdning ligner teknologisk determinisme, kombineret med stoisk fokus på det, han selv kan påvirke.
+- Åbent spørgsmål til Johan: hvor går hans egen grænse for, hvad Tattoodo lader AI gøre for studier og kunder? Han vil tænke over det.
 
 ## Idéer og personer vi har gravet i
 
