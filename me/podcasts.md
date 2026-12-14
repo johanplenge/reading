@@ -4,7 +4,7 @@ Senest opdateret: 3. december 2026
 
 ## Det han lytter til
 
-- **Lenny's Podcast:** hans favorit. Fx Geoffrey Moore (beachhead og crossing the chasm), Gamma, Whatnot, OpenAI's designchef.
+- **Lenny's Podcast:** hans favorit. Fx Geoffrey Moore (beachhead og crossing the chasm), Gamma, Whatnot, OpenAI's designchef. Rob Snyder om PULL og product market fit (dec. 2026): "en af de bedste episoder længe".
 - **Modern Wisdom** (Chris Williamson): fx afsnittene med Cameron Hanes og Matthew McConaughey (sidstnævnte gemt).
 - **Diary of a CEO:** når det er den rigtige gæst.
 
@@ -12,6 +12,7 @@ Senest opdateret: 3. december 2026
 
 - Tech-ledere der taler om, hvor udviklingen er på vej hen.
 - Taktisk indhold om, hvordan man bliver bedre med nye værktøjer, især AI.
+- Enkle, praktiske frameworks til det, han selv har kæmpet med (fx PULL til PMF). (14. dec. 2026)
 - Gæster han også har læst bøger af (Hanes, McConaughey).
 
 ## Forslag vi har givet (ikke afprøvet endnu)

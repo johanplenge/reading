@@ -1,0 +1,43 @@
+# Rob Snyder: An 86-minute guide to finding PMF (Lenny's Podcast)
+
+- **Gæst:** Rob Snyder, forfatter til *The Power of Pull*, nyhedsbrevet *The Physics of Startups*. Har hjulpet ca. 50 startups fra 0 til over 1 mio. $ ARR (iflg. Lenny).
+- **Udgivet:** 25. okt. 2026. **Lyttet:** ca. 14. dec. 2026
+- **Kilde:** transcript via Lenny-connectoren, https://www.lennysnewsletter.com/p/an-86-minute-guide-to-finding-pmf
+- **Johans dom:** "en af de bedste episoder jeg har lyttet til længe". Har altid kæmpet med, hvordan man skal tænke om og måle product market fit. PULL er enkelt og praktisk.
+- **Begreb:** [PULL-frameworket](../concepts/pull-framework.md)
+
+## Kernen
+- Det er ikke pain points, value props eller "hair on fire", der får folk til at købe. Folk kan godt sige "fedt, det løser vores problem", og så alligevel ikke droppe deres prioriteter. Det handler om **prioriteter**: et projekt, de prøver at få gjort nu, men sidder fast i.
+- Pull eksisterer før og uafhængigt af dig. Du kan ikke overbevise nogen om at have det, kun finde det. (Rob: befriende, han troede, han var dårlig til at sælge.)
+- Pull er noget en **person** har, ikke en virksomhed. Ikke "SpaceX", men juridisk chef hos SpaceX med et bestemt projekt.
+- Test: er det **mærkeligt for dem ikke at købe**? Pull lyder som "Vent, kan I det? Hvordan kommer vi i gang?" Alt andet, også begejstret "spændende, send noget materiale", er ikke pull.
+
+## Processen fra idé til skalering
+1. **Idé:** skriv en PULL-hypotese. 90 % af hans 50 startups fandt den ved at gå ud og få førstehåndserfaring (følge folk i dagevis), 10 % fra egen erfaring. Ikke fra whiteboardet.
+2. **Vis den:** to slides. (1) "Du prøver at gøre X nu pga. Y, du har kigget på Z, men det er ikke godt nok fordi W. Har jeg ret?" (2) En simpel skitse af, hvordan vi kan hjælpe.
+3. **Første samtaler:** kort, interessant besked ("Snoop Dogg investerede i os"), ikke pitch. LinkedIn: 20 om dagen, 30 til 40 % accepterer, 30 til 50 % af dem svarer. AI-personalisering virker ikke her.
+4. **Salgsmødet (30 min):** "Hvorfor tog du mødet?" Så aftal dagsorden og "må jeg stille et par spørgsmål?". Spørg ind til alle fire bogstaver, også det skræmmende: "Er de andre muligheder gode nok?"
+5. **Efter 5 samtaler:** stop op. Ingen pull? Ny hypotese. **Hail Mary:** "Er der noget på din to-do-liste, du ville betale mig for at løse nu?" Flere startups har pivoteret på svaret. **Goblin mode:** nødbremsen, gør vanvittige ting for at komme foran kunder (fly til en konference, forældre der banker på tandlæger).
+6. **Luk handlen:** kom tilbage med mockup og plan. Pris ud fra de to L'er: hvad koster alternativet (fx konsulenter 50.000 $/år)? Tidligt tester han *vilje til at handle*, ikke betalingsvilje. Store handler: "Hvornår skal det vise resultater?" og arbejd baglæns.
+7. **Ingen design partners, pilots eller PoC'er** (medmindre kunden kræver det). Design partners "leger Steve Jobs" og køber aldrig. Det er et negativt signal til folk med pull og positivt til folk uden. Hellere sælge noget service-formet først.
+8. **Levering og retention:** alle kunder vil churne, indtil de når X, hvorefter det er mærkeligt at churne (Slack: antal beskeder). Find X, og byg et "lyntog" derhen. Lever selv i starten. Churner 90 %: find de få segmenter, der bliver (eksempel: horisontalt AI-workflowprodukt, der endte som premiumprodukt til freight forwarders).
+9. **Case-study-fabrikken:** en startup er én case study gentaget uendeligt. Tre trin: pipeline, salg, levering. Brug *theory of constraints*: find flaskehalsen, og fokuser kun på den.
+
+## Gode eksempler
+- **Jump** (AI-noter til finansielle rådgivere): P = bruge mindst tid på mødenoter. U = lovkrav, ellers risiko for fængsel. L = generiske AI-notetagere. L = ingen CRM-integration, uklart om SEC-compliant. Forsikringsagenter havde P men ikke U, så ingen pull.
+- **Linear vs. Jira:** bedre UX virker kun, hvis den dårlige oplevelse faktisk blokerer nogen. Rob prøvede "bedre UX" i HR-software, og køberen var ligeglad.
+- "Giv mig en 100x bedre printer, jeg køber den ikke, for jeg er ikke blokeret."
+- Tar pit-idé: kopiere en klar vinder uden en teori om, hvem der er blokeret på en anden måde.
+
+## Mine tanker (læsemakker)
+- PULL er i virkeligheden Jobs to be Done (Bob Moesta) skåret ned til en tjekliste, med "unavoidable" og "limitations" som de skarpe nye dele. Det gør det målbart pr. samtale i stedet for som en mavefornemmelse om PMF.
+- Bemærk skævheden: næsten alle eksempler er B2B-startups i 0-til-1. Han siger selv, at det er en teori "in development". Hvordan det passer på en tosidet markedsplads (kunder og artister) eller på en moden virksomhed, siger han kun lidt om.
+- Han rådgiver de startups, han nævner, så det er hans egne succeshistorier. Vi hører ikke om dem, hvor det ikke virkede.
+
+## Spørgsmål til Johan
+- Hvis du skriver PULL ud for Tattoodo i dag, for artisten og for kunden: hvilket bogstav er svagest?
+- Hvor har I tidligere fået "leaned out enthusiasm" og taget det som et ja?
+
+## Usikkerheder
+- Lenny nævner, at Linears produktchef Nan "lige gik til OpenAI". Ikke tjekket.
+- "Muse" som Robs AI-produkt: uklart hvilket produkt (?).
