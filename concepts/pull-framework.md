@@ -26,6 +26,9 @@ Pull er, når en bestemt person river produktet ud af hænderne på dig, fordi d
 - Efter salget: kunden skal nå det punkt X, hvor det er mærkeligt at churne.
 - Til sidst: kan vi gentage den samme case study igen og igen? Hvor er flaskehalsen: pipeline, salg eller levering?
 
+## Johans eget eksempel
+Tattoodo (14. dec. 2026): softwaren havde ikke pull, men "flere kunder nu" har det måske. Se [podcastnoten](../podcasts/2026-12-14-rob-snyder-pull.md#johans-anvendelse-tattoodo-14-dec-2026).
+
 ## Analogi
 En metaldetektor på stranden (Robs eget billede). Den lover ikke, at der er guld, hvor du står, men du graver ikke med en ske.
 

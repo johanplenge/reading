@@ -34,6 +34,27 @@
 - Bemærk skævheden: næsten alle eksempler er B2B-startups i 0-til-1. Han siger selv, at det er en teori "in development". Hvordan det passer på en tosidet markedsplads (kunder og artister) eller på en moden virksomhed, siger han kun lidt om.
 - Han rådgiver de startups, han nævner, så det er hans egne succeshistorier. Vi hører ikke om dem, hvor det ikke virkede.
 
+## Johans anvendelse: Tattoodo (14. dec. 2026)
+**Erkendelsen:** Tattoodo har længe pushet software til artister, og softwaren har ikke pull.
+
+**Johans PULL-hypotese** (har hørt den i årevis, senest i salgsmøder med TLS, Chaos Art Gallery, Oh Boy, Dropout og Miami Ink):
+- **P:** flere kunder, få forretningen til at vokse. Øverst på to-do-listen. 20 års vækst i efterspørgsel har givet langt flere tatovører, der kæmper om de samme kunder.
+- **U:** regningerne skal betales nu. Ruben (medejer, Dropout): tatovører stopper hele tiden, fordi de ikke kan skaffe kunder.
+- **L:** Instagram, TikTok, Google, Facebook, bureauer (som gør det samme).
+- **L:** sværere at bryde igennem støjen, dyrere, svært at følge med. De fleste har prøvet uden resultat.
+
+**Historikken:** Tattoodo leverede tidligere leads og tjente kun på nye kunder. Det hang ikke sammen: Tattoodo var bare én på listen af options, studier (især i USA) kører kontant, og det var let at gå uden om platformen. Derfor skiftet til software: kører et studie med ca. 100 bookinger og 40.000 i GMV om måneden gennem Tattoodo, starter et flywheel.
+
+**Idéen:** led med "vi kan skaffe jer kunder", lad dem selv sige det, og gør så systemet til måden, kunderne leveres på (prioritet på platformen, promotions, front desk-værktøj og AI til konvertering og mindre admin).
+
+**Læsemakkerens vurdering:**
+- Passer med Rob: erkendelsen om push, at lede med det, de selv prøver at få gjort, og at softwaren skal være leveringen, ikke pitchen.
+- P er for bred. "Flere kunder" vil alle have. Hvem præcis: studieejer med tomme stole, ny artist, eller artist der er booket et halvt år frem (ingen pull)?
+- Det andet L er hele sagen: Tattoodo var selv på listen af muligheder, der ikke var gode nok. Hvorfor er Tattoodos efterspørgsel bedre nu, når Tattoodos egen vækst på Instagram også er blevet sværere?
+- Største risiko: slide 2 bliver lokkemad. De har pull efter kunder, ikke efter at skifte system. Test det åbent: vis kravet om at køre bookinger gennem systemet, og se om de stadig spørger "hvordan kommer vi i gang?".
+- Pris: tag udgangspunkt i det, de i dag bruger på annoncer og bureau, og værdien af en booking. Abonnement frem for kun provision mindsker problemet med at gå uden om platformen.
+- Definer X for retention, fx første Tattoodo-booking inden for 14 dage.
+
 ## Spørgsmål til Johan
 - Hvis du skriver PULL ud for Tattoodo i dag, for artisten og for kunden: hvilket bogstav er svagest?
 - Hvor har I tidligere fået "leaned out enthusiasm" og taget det som et ja?
