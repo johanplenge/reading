@@ -55,9 +55,18 @@
 - Pris: tag udgangspunkt i det, de i dag bruger på annoncer og bureau, og værdien af en booking. Abonnement frem for kun provision mindsker problemet med at gå uden om platformen.
 - Definer X for retention, fx første Tattoodo-booking inden for 14 dage.
 
+### Opdatering: Miami Ink-aftalen og de 20 shops (14. dec. 2026)
+- Aftale lukket med ejeren af Miami Ink: "red min forretning, overtag bookingerne, gør hvad der skal til", 10 % af alle bookinger. I dag ca. $25k/md., mål $60k (som i storhedstiden). Har haft det svært af de samme grunde som ovenfor plus dårlig ledelse (et mønster i branchen).
+- Plan: (1) konvertering fra under 10 % til ca. 40 % med AI og hurtige svar, (2) styre organiske leads til partnere, (3) mere paid, når konverteringen er høj, (4) lavere Stripe-fees ved volumen, (5) organiske opslag til 3 mio. på IG og 15 mio. på FB, (6) marketing og retention for partnere ("tid til at booke igen").
+- Segment: shop owners, ikke enkelte artister. Kæmpende shops efter hårde år (stærkest), og ambitiøse med flere shops (The London Social Group: 4 shops, vil have 10).
+- Model: no cure no pay, kommission tages af depositum, når kunden er booket. Overvejer at gøre ikke-kontante bookinger gennem Tattoodo til et krav.
+- Mål: Tattoodo skal blive profitabel nu (underskud i 10 år, ellers lukker vi). Fokus: udvælge ca. 20 shops, redde eller vækste dem, få vores cut. Skalering kommer bagefter.
+- Vurdering: tydelig pull-shaped action, og han accepterede systemet. Kontantkravet er også kvalificering (pull = siger ja). Afklar: 10 % af alle bookinger eller kun dem, vi skaffer? Udvælgelseskriterie: gode artister, dårlig drift. Konvertering er det stærkeste håndtag. Mål baseline nu. Regn break-even baglæns (20 shops x ca. $4k = ca. $80k/md.?), og vælg shops i få byer med mange organiske leads.
+
 ## Spørgsmål til Johan
 - Hvis du skriver PULL ud for Tattoodo i dag, for artisten og for kunden: hvilket bogstav er svagest?
 - Hvor har I tidligere fået "leaned out enthusiasm" og taget det som et ja?
+- Hvor mange shops kræver break-even, og hvad koster levering pr. shop?
 
 ## Usikkerheder
 - Lenny nævner, at Linears produktchef Nan "lige gik til OpenAI". Ikke tjekket.
