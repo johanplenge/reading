@@ -15,11 +15,15 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 ### 2026-12-20 (kapitel 3, "Quieting Self 1")
 - Startede i morges og kan rigtig godt lide den.
 - Spurgte, om Claude har læst bogen eller kun kender den fra omtale online.
+- Kender Self 1 fra sig selv: som ung til fodbold, hvor "presset lammede mig i stedet for bare at spille".
+- Genkender alle eksemplerne fra folk omkring sig, især i sport, men også når man skal præstere: møder, taler osv.
+- Det, der optager ham mest: hvordan han kan hjælpe sin søn Wilson, som stresser til fodbold, når han laver en fejl og ikke spiller så godt, som han kan.
 
 ## Idéer og personer vi har gravet i
 
 ## Hans egne refleksioner og koblinger
 (til arbejde, ledelse, løb, familie)
+- **Forældreskab (20. dec. 2026):** Wilson og fodbold. Ideer vi drøftede: forælderens kommentarer kan blive barnets Self 1. Beskriv i stedet for at dømme, og spørg hvad han så og mærkede. "Jeg elsker at se dig spille" (Bruce Brown og Rob Miller, Proactive Coaching, ikke fra bogen). Tal om kampen senere, når han selv tager det op.
 
 ## Forbindelser til andre bøger
 - *The Untethered Soul* og *Living Untethered* (Singer, 5/5): stemmen i hovedet ligner Self 1.

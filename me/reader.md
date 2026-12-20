@@ -23,3 +23,7 @@
 ## Sådan lærer han bedst (antagelse, ret til)
 - Analogier og konkrete eksempler før teori.
 - Kort og præcist. I travle perioder: lettere og med fortælling.
+
+## Familie
+- Søn: Wilson, spiller fodbold og stresser, når han laver fejl (20. dec. 2026).
+- Johan spillede selv fodbold som ung, og presset kunne lamme ham (20. dec. 2026).
