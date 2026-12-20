@@ -4,6 +4,7 @@ Alt Johan har læst. Hovedlisten er genereret fra Goodreads-eksporten 27. okt. 2
 
 ## Efter eksporten (27. okt. 2026)
 
+- [The Inner Game of Tennis](books/the-inner-game-of-tennis.md) | W. Timothy Gallwey | i gang fra 20. dec. 2026 (lydbog)
 - [The Thinking Machine](books/the-thinking-machine.md) | Stephen Witt | 5/5 | læst 10. dec. 2026 (lydbog)
 - [The Comfort Crisis](books/the-comfort-crisis.md) | Michael Easter | læst nov. 2026 (lydbog) | kunne rigtig godt lide den, ingen rating endnu
 
