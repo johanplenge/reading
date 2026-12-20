@@ -34,6 +34,7 @@ Ikke aktive. Den sidste bog før *The Thinking Machine* var *Stumbling on Happin
 
 ## Andre bud vi har drøftet
 
+- **Win the Inside Game** (Steve Magness, 2025): Johan fandt den selv 20. dec. 2026. Beslægtet med *The Inner Game of Tennis*, men bredere (fra overlevelsestilstand til at trives, indre motivation) og med forskning bag. Vent lidt efter Gallwey, så den ikke føles som en gentagelse. Kan måske erstatte *Do Hard Things* som næste bog af Magness.
 - **Bud 20. dec. 2026:** *Creativity, Inc.* som hovedbud (Pixar ventede ca. 20 år på, at teknologien kunne bære en spillefilm, rammer hans spørgsmål om at være klar). Alternativer: *Do Hard Things*, *The Surrender Experiment*, *Project Hail Mary* til juleferien.
 - **Efter The Thinking Machine:** *The Innovator's Dilemma* (Christensen, på hans liste). Jensen henviser til den. Forbehold: den er akademisk og tæt, og han droppede *Competing Against Luck* af samme forfatter. Måske bedre som opsummering eller podcast end som hel bog. (3. dec. 2026)
 
