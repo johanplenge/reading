@@ -31,7 +31,7 @@ Han synes selv, det kan være svært at vælge næste bog og ramme den rigtige g
 - **Elsker:** bøger med én stærk idé og en personlig stemme. Fortællinger med fremdrift, hvor en person kæmper sig igennem noget. Journalist på eventyr plus videnskab (*Born to Run*, *Breath*, *The Comfort Crisis*).
 - **Giver 3 stjerner:** taktiske playbooks og hype, fx *10X Rule*, *Hacking Growth*, *The Effective Executive*, *Only the Paranoid Survive*, *Getting to Yes*.
 - **Dropper:** tørre, systematiske bøger og bøger der ikke føles nye for ham: *Thinking in Systems*, *Competing Against Luck*, *Deep Work* (han kendte allerede budskabet om dybt arbejde).
-- **Mister pusten midtvejs:** *Thinking in Bets* (kold mod slutningen), *Stumbling on Happiness* (svær at fordybe sig i, når han har travlt).
+- **Mister pusten midtvejs:** *Thinking in Bets* (kold mod slutningen), *Stumbling on Happiness* (svær at fordybe sig i, når han har travlt), *What to Make of a Life* (Collins, gik lidt kold i den, 20. dec. 2026, selv om han elsker Collins).
 - **Retning:** siden 2025 er han drejet fra ren business mod mening og sindet (Singer, Tolle, Peck, *The Four Agreements*).
 - **I travle perioder** har han brug for noget lettere med fortælling, ikke tætte argumenterende bøger.
 

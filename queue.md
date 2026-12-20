@@ -1,6 +1,6 @@
 # Kø: nu, næste og pause
 
-Senest opdateret: 10. december 2026. Spørg Johan, hvad der har ændret sig siden.
+Senest opdateret: 20. december 2026. Spørg Johan, hvad der har ændret sig siden.
 
 ## Læser nu
 
@@ -21,15 +21,16 @@ Senest opdateret: 10. december 2026. Spørg Johan, hvad der har ændret sig side
 ## Sat på pause
 
 - **Stumbling on Happiness** (Daniel Gilbert): gik kold i den, ca. 4,5 time tilbage af lydbogen. Ingen grund til at gøre den færdig.
+- **What to Make of a Life** (Jim Collins): begyndte, men gik lidt kold i den (20. dec. 2026). Hvorfor er uklart, spørg.
 
-## I gang ifølge Goodreads (okt. 2026, status uklar)
+## I gang ifølge Goodreads (skærmbillede 20. dec. 2026, status uklar)
 
-- *What to Make of a Life* (Jim Collins)
-- *The Spy and the Traitor* (Ben Macintyre): anbefalet som let lydbog i en travl periode
-- *Thinking, Fast and Slow* (Daniel Kahneman)
+- *The Spy and the Traitor* (Ben Macintyre): 0 % på Goodreads. Anbefalet som let lydbog i en travl periode
+- *Thinking, Fast and Slow* (Daniel Kahneman): 29 % på Goodreads
 
 ## Andre bud vi har drøftet
 
+- **Bud 20. dec. 2026:** *Creativity, Inc.* som hovedbud (Pixar ventede ca. 20 år på, at teknologien kunne bære en spillefilm, rammer hans spørgsmål om at være klar). Alternativer: *Do Hard Things*, *The Surrender Experiment*, *Project Hail Mary* til juleferien.
 - **Efter The Thinking Machine:** *The Innovator's Dilemma* (Christensen, på hans liste). Jensen henviser til den. Forbehold: den er akademisk og tæt, og han droppede *Competing Against Luck* af samme forfatter. Måske bedre som opsummering eller podcast end som hel bog. (3. dec. 2026)
 
 - **Udholdenhed:** *The Rise of the Ultra Runners* (på hans liste)
