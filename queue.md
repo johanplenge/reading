@@ -21,9 +21,12 @@ Senest opdateret: 20. december 2026. Spørg Johan, hvad der har ændret sig side
 ## Sat på pause
 
 - **Stumbling on Happiness** (Daniel Gilbert): gik kold i den, ca. 4,5 time tilbage af lydbogen. Ingen grund til at gøre den færdig.
-- **What to Make of a Life** (Jim Collins): begyndte, men gik lidt kold i den (20. dec. 2026). Hvorfor er uklart, spørg.
+- **What to Make of a Life** (Jim Collins): begyndte, men gik lidt kold i den, før *Stumbling on Happiness* (20. dec. 2026). Hvorfor er uklart.
 
-## I gang ifølge Goodreads (skærmbillede 20. dec. 2026, status uklar)
+## Gamle "currently reading" på Goodreads (skærmbillede 20. dec. 2026)
+
+Ikke aktive. Den sidste bog før *The Thinking Machine* var *Stumbling on Happiness* (Johan, 20. dec. 2026), så disse er fra før.
+
 
 - *The Spy and the Traitor* (Ben Macintyre): 0 % på Goodreads. Anbefalet som let lydbog i en travl periode
 - *Thinking, Fast and Slow* (Daniel Kahneman): 29 % på Goodreads
