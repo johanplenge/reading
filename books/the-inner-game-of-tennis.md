@@ -18,6 +18,7 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 - Kender Self 1 fra sig selv: som ung til fodbold, hvor "presset lammede mig i stedet for bare at spille".
 - Genkender alle eksemplerne fra folk omkring sig, især i sport, men også når man skal præstere: møder, taler osv.
 - Hvad han selv ville have haft brug for som ung: "værktøjer til hvordan man kan fjerne støjen fra Self 1, så man bare kunne spille frit". Har altid været frustreret over, hvorfor man nogle gange spiller frit og andre gange under niveau, fordi man mærker presset. Glæder sig til teknikkerne.
+- Mønstret i hans egen fodbold: det afhang af, hvor meget der var på spil. Tænkte han meget over kampen inden, "alle de gode ting og mål jeg skulle score", blev han anonym. Gik han "uimponeret" ind uden at have tænkt over den, spillede han frit. Vores kobling: forventningen inden kampen bliver den målestok, Self 1 dømmer efter (resultatmål frem for at være i det, der sker).
 - Det, der optager ham mest: hvordan han kan hjælpe sin søn Wilson, som stresser til fodbold, når han laver en fejl og ikke spiller så godt, som han kan.
 
 ## Idéer og personer vi har gravet i
@@ -28,6 +29,7 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 - **Forældreskab (20. dec. 2026):** Wilson og fodbold. Ideer vi drøftede: forælderens kommentarer kan blive barnets Self 1. Beskriv i stedet for at dømme, og spørg hvad han så og mærkede. "Jeg elsker at se dig spille" (Bruce Brown og Rob Miller, Proactive Coaching, ikke fra bogen). Tal om kampen senere, når han selv tager det op.
 
 ## Forbindelser til andre bøger
+- *Choke* (Sian Beilock, 2010): forskning i, hvorfor folk præsterer under pres. Mulig næste bog, hvis han vil have videnskaben bag (ikke på hans liste, 20. dec. 2026).
 - *The Untethered Soul* og *Living Untethered* (Singer, 5/5): stemmen i hovedet ligner Self 1.
 - *Peak* (Ericsson, 5/5): to forskellige syn på, hvordan man bliver dygtig (bevidst øvelse og at give slip).
 
