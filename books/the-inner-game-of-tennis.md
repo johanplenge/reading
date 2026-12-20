@@ -20,6 +20,7 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 - Det, der optager ham mest: hvordan han kan hjælpe sin søn Wilson, som stresser til fodbold, når han laver en fejl og ikke spiller så godt, som han kan.
 
 ## Idéer og personer vi har gravet i
+- **W. Timothy Gallwey (20. dec. 2026):** født 1938 i San Francisco. Anfører for Harvards tennishold i 1960, senere tennistræner. Mediterede i 1970'erne og fulgte Maharaj Ji (Prem Rawat), og det ses i bogen. Bogen kom i 1974 og blev en hel serie (golf, musik, arbejde). John Whitmore, manden bag GROW-modellen, byggede videre på hans idéer (Claudes egen viden).
 
 ## Hans egne refleksioner og koblinger
 (til arbejde, ledelse, løb, familie)
@@ -32,4 +33,5 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 ## Citater
 
 ## Usikkerheder
+- Gallweys tid i flåden og på Prescott College: Claude huskede det, men det er ikke bekræftet ved søgning (?).
 - Kapitlets titel er hørt som "quiting yourself". Det er formentlig "Quieting Self 1" (?).
