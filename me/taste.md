@@ -23,6 +23,8 @@ Han synes selv, det kan være svært at vælge næste bog og ramme den rigtige g
 
 ## Mønstre
 
+- **Lære eller blive inspireret (20. dec. 2026):** "Det må gerne være en jeg lærer noget af eller bliver inspireret af. Det er dem jeg bedst kan li." Det er det, han går efter, når han vælger næste bog. Underholdning alene er ikke nok.
+
 - **Mistillid til skråsikkerhed (10. dec. 2026):** "Jeg er altid skeptisk, når nogen siger 0 %." Han tænker i sandsynligheder og kan lide forfattere, der indrømmer usikkerhed.
 
 - **Founder-saga med teknik og et mørkt efterspil (10. dec. 2026):** *The Thinking Machine* fik 5/5. Han blev ved trods svær teknik (CPU, CUDA, strøm), fordi Jensens væddemål spejler hans egen situation, og slutningens alvor om AI-risiko løftede bogen.
