@@ -15,6 +15,7 @@ Senest opdateret: 20. december 2026. Spørg Johan, hvad der har ændret sig side
 
 ## Næste i køen (anbefalet 23. nov. 2026)
 
+0. **The Inner Game of Tennis** (W. Timothy Gallwey), lydbog: Johans eget forslag 20. dec. 2026 (på hans Goodreads-liste, set på Audible). Kort, og den forbinder sporene om mening og om at blive dygtigere. Derefter *Creativity, Inc.*
 1. **Do Hard Things** (Steve Magness): bygger videre på *The Comfort Crisis*, men vent lidt, så den ikke føles som en gentagelse.
 2. **The Happiness Hypothesis** (Jonathan Haidt): når der er mere ro. Han kender elefanten og rytteren fra *Switch*.
 
