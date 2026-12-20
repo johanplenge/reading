@@ -17,6 +17,7 @@ Hans eget forslag 20. dec. 2026. Den stod på hans Goodreads-liste og dukkede op
 - Spurgte, om Claude har læst bogen eller kun kender den fra omtale online.
 - Kender Self 1 fra sig selv: som ung til fodbold, hvor "presset lammede mig i stedet for bare at spille".
 - Genkender alle eksemplerne fra folk omkring sig, især i sport, men også når man skal præstere: møder, taler osv.
+- Hvad han selv ville have haft brug for som ung: "værktøjer til hvordan man kan fjerne støjen fra Self 1, så man bare kunne spille frit". Har altid været frustreret over, hvorfor man nogle gange spiller frit og andre gange under niveau, fordi man mærker presset. Glæder sig til teknikkerne.
 - Det, der optager ham mest: hvordan han kan hjælpe sin søn Wilson, som stresser til fodbold, når han laver en fejl og ikke spiller så godt, som han kan.
 
 ## Idéer og personer vi har gravet i
